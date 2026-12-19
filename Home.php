@@ -934,7 +934,7 @@
             include './db.connection/db_connection.php';
 
             // Fetch latest 3 blogs with video
-            $sql = "SELECT id, title, main_content, main_image, video FROM blogs ORDER BY created_at DESC LIMIT 3";
+            $sql = "SELECT id, slug, title, main_content, main_image, video FROM blogs ORDER BY created_at DESC LIMIT 3";
             $result = $conn->query($sql);
 
             if ($result->num_rows > 0) {
@@ -942,6 +942,7 @@
 
                 while ($row = $result->fetch_assoc()) {
                     $blog_id = $row['id'];
+                    $blog_slug = !empty($row['slug']) ? urlencode($row['slug']) : $blog_id;
                     $title = $row['title'];
                     $main_content = $row['main_content'];
                     $main_image = $row['main_image'];
@@ -972,7 +973,7 @@
                     echo "<p class='card-text'>" . substr($main_content, 0, 90) . "...</p>";
 
                     // Link to full blog post
-                    echo "<a href='/fullblog?id={$blog_id}' class='btn-style7 v6 wow fadeInUp animated'>Read more</a>";
+                    echo "<a href='/fullblog?id={$blog_slug}' class='btn-style7 v6 wow fadeInUp animated'>Read more</a>";
 
 
                     echo "</div>"; // End card body
