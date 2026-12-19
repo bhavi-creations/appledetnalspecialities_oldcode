@@ -6,6 +6,7 @@ include './db.connection/db_connection.php';
 $blog_input = isset($_GET['id']) ? $_GET['id'] : '';
 
 if (empty($blog_input)) {
+    http_response_code(404);
     echo "<h1 style='color:gold; text-align:center; margin-top:50px;'>Invalid Blog Request</h1>";
     exit;
 }
@@ -27,6 +28,7 @@ $result = $stmt->get_result();
 $blog = $result->fetch_assoc();
 
 if (!$blog) {
+    http_response_code(404);
     echo "<h1 style='color:gold; text-align:center; margin-top:50px;'>Blog Not Found!</h1>";
     exit;
 }
