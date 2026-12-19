@@ -972,7 +972,7 @@
                     echo "<p class='card-text'>" . substr($main_content, 0, 90) . "...</p>";
 
                     // Link to full blog post
-                    echo "<a href='fullblog_newpage.php?id={$blog_id}' class='btn-style7 v6 wow fadeInUp animated'>Read more</a>";
+                    echo "<a href='/fullblog?id={$blog_id}' class='btn-style7 v6 wow fadeInUp animated'>Read more</a>";
 
 
                     echo "</div>"; // End card body
