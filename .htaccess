@@ -1,15 +1,86 @@
+# Enable Rewrite Engine
 RewriteEngine On
+RewriteBase /
 
-# Main pages should work with or without .php before blog slug routing.
-RewriteRule ^blogs/?$ Blogs.php [NC,L]
-RewriteRule ^appointment/?$ Appointment.php [NC,L]
+# ============================================
+# ENVIRONMENT-BASED CONFIGURATION
+# ============================================
+# Set environment variable based on server
+# Method 1: Detect by server IP or hostname
+# Method 2: Manually set in Apache/PHP config
+# Method 3: Check specific directory existence
 
+# Auto-detect AWS by checking common AWS identifiers
+# Skip PHP hiding rules if on AWS
+SetEnvIf Host "amazonaws.com" IS_AWS=1
+SetEnvIf Host "your-aws-domain.com" IS_AWS=1
+SetEnvIf Host "aws.yourdomain.com" IS_AWS=1
+
+# Or detect by server IP pattern (replace with your AWS IP range)
+# SetEnvIf Remote_Addr "^3\..*" IS_AWS=1
+# SetEnvIf Remote_Addr "^18\..*" IS_AWS=1
+
+# ============================================
+# PHP EXTENSION HIDING (NOT on AWS)
+# ============================================
+
+# Remove .php extension from URL (301 redirect)
+RewriteCond %{ENV:IS_AWS} !^1$
+RewriteCond %{THE_REQUEST} ^GET\ /[^?\s]+\.php [NC]
+RewriteRule ^(.*)\.php$ /$1 [R=301,L,NE]
+
+# Internal rewrite: Add .php extension if file exists
+RewriteCond %{ENV:IS_AWS} !^1$
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME}.php -f
-RewriteRule ^([a-zA-Z0-9_-]+)$ $1.php [L,QSA]
+RewriteRule ^(.+)/?$ $1.php [L,QSA]
 
-# Blog SEO URLs
+# ============================================
+# AWS-SPECIFIC RULES (Optional)
+# ============================================
+# These rules ONLY apply on AWS
+# Example: Different caching, redirects, etc.
+
+# RewriteCond %{ENV:IS_AWS} ^1$
+# RewriteRule ... [rules specific to AWS]
+
+# ============================================
+# COMMON SECURITY & OPTIMIZATION
+# ============================================
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Character encoding
+AddDefaultCharset UTF-8
+
+# Compression
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript
+</IfModule>
+
+# Error documents (optional)
+# ErrorDocument 404 /404.php
+# ErrorDocument 500 /500.php
+
+
+
+RewriteEngine On
+
+RewriteRule ^([a-zA-Z0-9-]+)$ newsletter.php?slug=$1 [L,QSA]
+
+
+
+RewriteEngine On
+
+# URL చివర .php లేకుండా ఉండటానికి
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^([a-zA-Z0-9_-]+)$ fullblog.php?id=$1 [L,QSA]
+
