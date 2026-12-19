@@ -2,6 +2,39 @@
 RewriteEngine On
 RewriteBase /
 
+# ---------- SEO redirects (301) ----------
+# Homepage duplicates -> /
+RewriteCond %{THE_REQUEST} \s/(Home|home|index)(\.php)?[\s?]
+RewriteRule ^ / [R=301,L]
+
+# Old homepage blog links -> blog posts
+RewriteCond %{THE_REQUEST} \s/fullblog_newpage(\.php)?\?id=118[\s&]
+RewriteRule ^ /fullblog?id=dental-crowns-vs-veneers [R=301,L]
+RewriteCond %{THE_REQUEST} \s/fullblog_newpage(\.php)?\?id=117[\s&]
+RewriteRule ^ /fullblog?id=small-tooth-problems-warning-signs [R=301,L]
+RewriteCond %{THE_REQUEST} \s/fullblog_newpage(\.php)?\?id=116[\s&]
+RewriteRule ^ /fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference [R=301,L]
+
+# Old underscore URLs -> treatment pages
+RewriteRule ^dental_implants_treatment_in_vizianagaram(\.php)?$ /Dental-Implants-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^gum_care_treatment_in_vizianagaram(\.php)?$ /Gum-Care-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^gum_surgery_treatment_in_vizianagaram(\.php)?$ /Gum-Surgery-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^rootcanal_treatment_in_vizianagaram(\.php)?$ /Rootcanal-Treatment-In-Vizianagaram [R=301,L]
+RewriteRule ^periapical_surgery_treatment_in_vizianagaram(\.php)?$ /Periapical-Surgery-Treatment-In-Vizianagaram [R=301,L]
+
+# Capitalised URLs -> real pages
+RewriteCond %{THE_REQUEST} \s/Appointment(\.php)?[\s?]
+RewriteRule ^ /appointment [R=301,L]
+RewriteCond %{THE_REQUEST} \s/Service[\s?]
+RewriteRule ^ /service [R=301,L]
+RewriteCond %{THE_REQUEST} \s/Doctor[\s?]
+RewriteRule ^ /doctor [R=301,L]
+RewriteCond %{THE_REQUEST} \s/Gallery[\s?]
+RewriteRule ^ /gallery [R=301,L]
+RewriteCond %{THE_REQUEST} \s/Blogs[\s?]
+RewriteRule ^ /blogs [R=301,L]
+# ---------- end SEO redirects ----------
+
 # ============================================
 # ENVIRONMENT-BASED CONFIGURATION
 # ============================================
