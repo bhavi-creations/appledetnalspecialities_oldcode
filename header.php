@@ -254,8 +254,26 @@
     }
   </script>
 
+<?php
+// Canonical: this page's own clean URL
+$canonicalBase = 'https://appledentalspecialities.in';
+$canonicalPath = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
+$canonicalPath = preg_replace('/\.php$/', '', $canonicalPath);
 
-  <link rel="canonical" href="https://appledentalspecialities.in/" />
+if (in_array($canonicalPath, ['/', '/index', '/Home', '/home'], true)) {
+    $canonical = $canonicalBase . '/';
+} elseif ($canonicalPath === '/fullblog' && !empty($_GET['id'])) {
+    $canonical = $canonicalBase . '/fullblog?id=' . rawurlencode($_GET['id']);
+} elseif ($canonicalPath === '/blogs') {
+    $canonical = $canonicalBase . '/blogs';
+} else {
+    $canonical = $canonicalBase . $canonicalPath;
+}
+?>
+<link rel="canonical" href="<?= htmlspecialchars($canonical, ENT_QUOTES) ?>" />
+
+
+
   <meta name="google-site-verification" content="QHmd8lU5Z5yG04JwRsb1LE-L58xUqclGX6c4rEio_ks"   />
   <!-- Google tag (gtag.js) -->
   <!-- Google tag (gtag.js) -->
