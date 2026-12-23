@@ -1,0 +1,2258 @@
+{
+  "/": {
+    "id": "S00",
+    "title": "Dental Clinic in Vizianagaram | Apple Dental Specialities",
+    "desc": "Visit Apple Dental Specialities near Ambatisatram Junction in Vizianagaram. Explore treatments, meet the team and request a dental appointment.",
+    "h1": "Dental Clinic in Vizianagaram",
+    "kind": "home",
+    "intro": "Apple Dental Specialities is a dental clinic on Phool Baugh Road in Vizianagaram. You can request a check-up for a new concern, ask about an existing tooth problem or explore ways to replace a missing tooth.",
+    "subheading": "How can we help?",
+    "body": "For tooth pain, tell the team when it started and whether chewing makes it worse. If you are comparing treatments, bring any previous dental records. A check-up can help you decide which options fit your needs.",
+    "faq": [
+      {
+        "q": "Can I request a visit without knowing the treatment?",
+        "a": "Yes. Describe your main concern when you contact reception. The dentist can assess it before discussing options."
+      },
+      {
+        "q": "Where is the clinic?",
+        "a": "The clinic is on the first floor of A.G. Complex, Phool Baugh Road, near Ambatisatram Junction in Vizianagaram."
+      }
+    ],
+    "related": {
+      "/service": "Dental Treatments in Vizianagaram",
+      "/doctor": "Meet Our Dental Team"
+    }
+  },
+  "/About": {
+    "id": "S01",
+    "title": "About Apple Dental Specialities | Vizianagaram",
+    "desc": "Get to know Apple Dental Specialities in Vizianagaram. Find out how the team plans a visit and where to find the clinic on Phool Baugh Road.",
+    "h1": "About Apple Dental Specialities",
+    "kind": "core",
+    "intro": "At Apple Dental Specialities, a visit starts with the change you have noticed and what you would like help with. The dental team examines the concern and explains options before you decide on care.",
+    "subheading": "What to bring to your visit",
+    "body": "If available, bring earlier dental X-rays or records and a current list of medicines. Tell the team about any previous difficulty with dental care so it can be considered during your visit.",
+    "faq": [
+      {
+        "q": "Can I discuss an existing treatment plan?",
+        "a": "Bring the plan and relevant records. The dentist may need a fresh examination before explaining your options."
+      },
+      {
+        "q": "How do I find the team?",
+        "a": "The team page introduces the clinicians. Reception can confirm who is available for your visit."
+      }
+    ],
+    "related": {
+      "/doctor": "Meet Our Dental Team",
+      "/Contact": "Contact Apple Dental Specialities"
+    }
+  },
+  "/Rootcanal-Treatment-In-Vizianagaram": {
+    "id": "S02",
+    "title": "Root Canal Treatment in Vizianagaram | Apple Dental",
+    "desc": "Learn why a tooth may need root canal treatment, how the canals are cleaned and when a filling or crown can protect the tooth.",
+    "h1": "Root Canal Treatment in Vizianagaram",
+    "kind": "service",
+    "intro": "Root canal treatment aims to save a tooth when its inner tissue is inflamed or infected. A dentist checks whether the tooth can be restored before recommending treatment.",
+    "subheading": "How a tooth is assessed and restored",
+    "body": "A bite test, sensitivity tests and an X-ray may help locate the problem. If a root canal is suitable, the dentist uses local anaesthetic, removes the affected tissue, cleans the canals and seals them. A final restoration protects the tooth.",
+    "icon": "root-canal.png",
+    "card": 1,
+    "picture": "rootcanal.jpg",
+    "faq": [
+      {
+        "q": "Will every toothache need a root canal?",
+        "a": "No. A cavity, a crack or a sore gum can cause similar symptoms. The examination determines which tissue needs care."
+      },
+      {
+        "q": "Can it be completed in one visit?",
+        "a": "Some teeth need more than one visit. The infection, root anatomy and final restoration affect the schedule."
+      },
+      {
+        "q": "Will I need a crown?",
+        "a": "A weakened back tooth may need a crown. Your dentist will consider the remaining tooth structure and how you bite."
+      },
+      {
+        "q": "What if pain returns in a treated tooth?",
+        "a": "Arrange a review. A crack, a problem with the restoration or a persistent infection can require different care."
+      }
+    ],
+    "related": {
+      "/Dental-Crown-Bridge-Treatment-In-Vizianagaram": "Dental Crowns and Bridges",
+      "/fullblog?id=why-does-my-tooth-hurt-when-i-chew": "Why Does My Tooth Hurt When I Chew?",
+      "/fullblog?id=71": "What If Tooth Pain Stops Before a Root Canal?",
+      "/fullblog?id=cracked-tooth-causes-warning-signs-treatment": "Cracked Tooth Symptoms and Treatment Options"
+    }
+  },
+  "/Dental-Implants-Treatment-In-Vizianagaram": {
+    "id": "S03",
+    "title": "Dental Implants in Vizianagaram | Apple Dental",
+    "desc": "Compare options for a missing tooth and learn how bone, gum health and healing affect dental implant planning in Vizianagaram.",
+    "h1": "Dental Implants in Vizianagaram",
+    "kind": "service",
+    "intro": "A dental implant supports a replacement tooth. The implant sits in the jaw, a connector joins it to a restoration and the visible crown replaces the chewing surface.",
+    "subheading": "Planning a replacement tooth",
+    "body": "The dentist checks your gums, bone, bite and medical history. Imaging helps plan placement. The team reviews healing before fitting the final restoration and shows you how to clean around it.",
+    "icon": "dental-implant.png",
+    "card": 2,
+    "picture": "s10.png",
+    "faq": [
+      {
+        "q": "Can an old gap still take an implant?",
+        "a": "Possibly. The space and remaining bone matter more than the age of the gap alone."
+      },
+      {
+        "q": "Is a bridge an alternative?",
+        "a": "Yes. A bridge uses support from neighbouring teeth or implants. A removable denture may also suit some gaps."
+      },
+      {
+        "q": "How many visits will I need?",
+        "a": "Assessment, placement, healing reviews and the final tooth may take separate visits. A personal plan follows examination."
+      },
+      {
+        "q": "Can gum problems affect an implant?",
+        "a": "Yes. Active gum disease needs attention. Ongoing cleaning and review protect the tissues around the implant."
+      }
+    ],
+    "related": {
+      "/Dental-Crown-Bridge-Treatment-In-Vizianagaram": "Dental Crowns and Bridges",
+      "/fullblog?id=87": "What Can Change After Losing a Tooth?",
+      "/fullblog?id=66": "Missing Teeth: Implant, Bridge or Denture?",
+      "/fullblog?id=84": "Planning Dental Implant Visits When Travelling",
+      "/fullblog?id=Missing-Teeth-Treatment-in-Vizianagaram": "A Missing Front Tooth After an Accident",
+      "/fullblog?id=dental-implant-cost-in-india": "What Does a Dental Implant Plan Include?"
+    }
+  },
+  "/Tooth-Extraction-Treatment-In-Vizianagaram": {
+    "id": "S04",
+    "title": "Tooth Extraction in Vizianagaram | Apple Dental",
+    "desc": "Find out when removal may be necessary, how wisdom teeth are assessed and what to discuss before and after a tooth extraction.",
+    "h1": "Tooth Extraction in Vizianagaram",
+    "kind": "service",
+    "intro": "A dentist may recommend removing a tooth that cannot be restored or a wisdom tooth causing problems. An examination helps establish whether another treatment could preserve it.",
+    "subheading": "Before and after removal",
+    "body": "The dentist checks the tooth and may take an X-ray to see its roots and nearby structures. Share your medical history and medicines. Ask for written instructions on caring for the extraction site and who to contact if recovery changes.",
+    "icon": "wisdom-tooth.png",
+    "card": 3,
+    "picture": "s8.png",
+    "faq": [
+      {
+        "q": "Can I save a broken tooth?",
+        "a": "Sometimes. The depth of the break, root condition and remaining structure help determine whether restoration is possible."
+      },
+      {
+        "q": "Does every wisdom tooth need removal?",
+        "a": "No. A tooth without disease or other problems may be monitored at routine visits."
+      },
+      {
+        "q": "Will I be awake?",
+        "a": "Many extractions use local anaesthetic. The clinician explains the appropriate approach and what sensations to expect."
+      },
+      {
+        "q": "When should I seek help afterwards?",
+        "a": "Contact the treating team urgently for bleeding that does not stop, worsening pain or swelling, fever or feeling unwell."
+      }
+    ],
+    "related": {
+      "/Rootcanal-Treatment-In-Vizianagaram": "Root Canal Treatment",
+      "/fullblog?id=impacted-wisdom-tooth": "Upper Wisdom Tooth Removal and Eye Concerns",
+      "/fullblog?id=79": "Wisdom Tooth Pain and When to Seek Care"
+    }
+  },
+  "/Periapical-Surgery-Treatment-In-Vizianagaram": {
+    "id": "S05",
+    "title": "Apicoectomy in Vizianagaram | Apple Dental",
+    "desc": "Understand root end surgery, why symptoms may persist after a root canal and how a dentist compares retreatment with surgery.",
+    "h1": "Root End Surgery in Vizianagaram",
+    "kind": "service",
+    "intro": "Root end surgery, also called an apicoectomy or periapical surgery, treats a problem near the tip of a tooth root. It may be an option when inflammation persists after root canal treatment.",
+    "subheading": "Why a treated tooth is checked again",
+    "body": "The dentist reviews the restoration, gum support and X-rays. If surgery is suitable, a clinician reaches the root through the gum, removes affected tissue and the root tip, and may seal the end. Reviews check healing.",
+    "icon": "sealant.png",
+    "card": 4,
+    "picture": "s13.png",
+    "faq": [
+      {
+        "q": "Is this another root canal?",
+        "a": "A repeat root canal usually works through the tooth. Root end surgery approaches the tip through the gum."
+      },
+      {
+        "q": "Will a sore tooth need surgery?",
+        "a": "Pain alone cannot answer that. A review may identify a bite issue, crack or a different source of pain."
+      },
+      {
+        "q": "Can I choose retreatment instead?",
+        "a": "Ask whether the canals can be reached again and whether the tooth has enough support to keep."
+      },
+      {
+        "q": "What records should I bring?",
+        "a": "Bring earlier X-rays, treatment notes and the dates of your root canal and any recent symptoms if available."
+      }
+    ],
+    "related": {
+      "/Rootcanal-Treatment-In-Vizianagaram": "Root Canal Treatment",
+      "/fullblog?id=cracked-tooth-causes-warning-signs-treatment": "Cracked Tooth Symptoms and Treatment Options"
+    }
+  },
+  "/Gum-Surgery-Treatment-In-Vizianagaram": {
+    "id": "S06",
+    "title": "Gum Surgery in Vizianagaram | Apple Dental",
+    "desc": "Learn when gum surgery may be discussed after gum treatment, what a pocket assessment measures and why follow-up visits matter.",
+    "h1": "Gum Surgery in Vizianagaram",
+    "kind": "service",
+    "intro": "Gum surgery may help treat areas of persistent gum disease or exposed roots. Its purpose depends on the condition of the gums, the bone around the teeth and how the area responded to earlier care.",
+    "subheading": "How the decision is made",
+    "body": "The dentist measures pockets around the teeth, checks for bleeding and may review X-rays. Some procedures improve access to deeper areas for cleaning. Others aim to cover an exposed root. Ask what the proposed procedure is intended to achieve.",
+    "icon": "gum-treatment.png",
+    "card": 5,
+    "picture": "s12.png",
+    "faq": [
+      {
+        "q": "Does bleeding mean I need surgery?",
+        "a": "No. Examination and non-surgical care are often the first steps for bleeding gums."
+      },
+      {
+        "q": "Why repeat pocket measurements?",
+        "a": "Comparing measurements after cleaning helps identify areas that remain difficult to maintain."
+      },
+      {
+        "q": "Can a laser replace surgery?",
+        "a": "A laser is a tool. The depth and location of disease guide the procedure and the instruments used."
+      },
+      {
+        "q": "What happens after treatment?",
+        "a": "You receive cleaning instructions for the treated area and a review plan to check healing and gum health."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=loose-tooth-sign-of-advanced-gum-disease": "Loose Teeth and Advanced Gum Disease",
+      "/fullblog?id=why-teeth-shift-gum-disease-and-bone-loss": "Gum Support, Bone Loss and Tooth Movement"
+    }
+  },
+  "/Dental-Crown-Bridge-Treatment-In-Vizianagaram": {
+    "id": "S07",
+    "title": "Crowns and Bridges in Vizianagaram | Apple Dental",
+    "desc": "Compare a crown for a weakened tooth with a bridge for a missing tooth. See what the dentist checks before preparing the teeth.",
+    "h1": "Dental Crowns and Bridges in Vizianagaram",
+    "kind": "service",
+    "intro": "A crown covers a damaged tooth. A bridge fills a gap using support from adjacent teeth or implants. Choosing between them starts with whether the tooth is present and can still be restored.",
+    "subheading": "What determines the fit",
+    "body": "The dentist examines the tooth, supporting gums and bite. A scan or impression records the shape. The dentist checks the contacts, bite and appearance before fitting the restoration and explains how to clean its edges.",
+    "icon": "crown.png",
+    "card": 6,
+    "picture": "crown3.png",
+    "faq": [
+      {
+        "q": "Is a cap the same as a crown?",
+        "a": "Yes. Both terms refer to a covering fitted over a prepared tooth."
+      },
+      {
+        "q": "Can a filling be enough?",
+        "a": "It can be if the remaining structure can support it. Larger fractures may need a different restoration."
+      },
+      {
+        "q": "Is a bridge removable?",
+        "a": "A conventional fixed bridge stays in place. A removable partial denture is a different way to replace a gap."
+      },
+      {
+        "q": "What if the bite feels high?",
+        "a": "Ask the clinic to check the fit, especially if chewing is uncomfortable or the tooth feels under pressure."
+      }
+    ],
+    "related": {
+      "/Dental-Implants-Treatment-In-Vizianagaram": "Dental Implants",
+      "/fullblog?id=dental-crowns-vs-veneers": "Dental Crowns vs Veneers: What Is Different?",
+      "/fullblog?id=87": "What Can Change After Losing a Tooth?"
+    }
+  },
+  "/Dental-Veneers-Treatment-In-Vizianagaram": {
+    "id": "S08",
+    "title": "Dental Veneers in Vizianagaram | Apple Dental",
+    "desc": "Explore options for front tooth chips, shape and staining. Compare veneers with bonding, whitening and crowns before choosing treatment.",
+    "h1": "Dental Veneers in Vizianagaram",
+    "kind": "service",
+    "intro": "A veneer covers the front surface of a tooth to change its appearance. The amount of healthy enamel, the bite and the reason for a mark or chip guide whether it is suitable.",
+    "subheading": "Comparing conservative options",
+    "body": "The dentist checks the tooth and gums first. A small chip may suit bonding, while some colour changes may respond to whitening. Veneers can require removal of enamel. Ask how much preparation each option would involve.",
+    "icon": "veneer.png",
+    "card": 7,
+    "picture": "s9.png",
+    "faq": [
+      {
+        "q": "Will a veneer cover a large crack?",
+        "a": "A crack needs a structural assessment first. A thin facing may not protect a weakened tooth."
+      },
+      {
+        "q": "Are all veneers reversible?",
+        "a": "No. Enamel removed during preparation cannot grow back. Discuss this before agreeing to treatment."
+      },
+      {
+        "q": "How does a veneer differ from a crown?",
+        "a": "A veneer mainly covers the front. A crown surrounds more of the tooth and may provide additional protection."
+      },
+      {
+        "q": "What about tooth grinding?",
+        "a": "Grinding can place stress on a veneer. Mention jaw soreness or worn edges during the assessment."
+      }
+    ],
+    "related": {
+      "/Teeth-Whitening-Treatment-In-Vizianagaram": "Teeth Whitening",
+      "/fullblog?id=dental-crowns-vs-veneers": "Dental Crowns vs Veneers: What Is Different?"
+    }
+  },
+  "/Clear-Aligners-In-Vizianagaram": {
+    "id": "S09",
+    "title": "Clear Aligners in Vizianagaram | Apple Dental",
+    "desc": "Compare clear aligners and braces, learn how removable trays move teeth and see why reviews and retainers are part of a treatment plan.",
+    "h1": "Clear Aligners in Vizianagaram",
+    "kind": "service",
+    "intro": "Clear aligners are removable trays made to move teeth in stages. The right method depends on your bite, the movements needed and how consistently you can wear the trays.",
+    "subheading": "From the first assessment to retainers",
+    "body": "The dentist examines your teeth and gums and records the bite. A plan sets out the intended movements. Reviews check that each tray fits. After active treatment, a retainer helps limit unwanted movement.",
+    "icon": "aligners.png",
+    "card": 8,
+    "picture": "s2.png",
+    "faq": [
+      {
+        "q": "Are aligners suitable for every gap?",
+        "a": "No. Gum support, the cause of the gap and the movements required all affect suitability."
+      },
+      {
+        "q": "Can I eat with the trays in?",
+        "a": "Remove them for meals and follow the cleaning instructions before putting them back."
+      },
+      {
+        "q": "What if a new tray will not fit?",
+        "a": "Contact the treating team before moving to the next set. They may need to check the fit or revise the schedule."
+      },
+      {
+        "q": "How do they compare with fixed braces?",
+        "a": "Braces stay attached to teeth. Aligners can be removed, so regular wear is essential. Some movements suit fixed braces better."
+      }
+    ],
+    "related": {
+      "/Smile-Makeover-Treatment-In-Vizianagaram": "Smile Makeover",
+      "/fullblog?id=Invisalign-Aligners-Permanently-Straighten-Your-Teeth": "Will Teeth Stay Straight After Clear Aligners?",
+      "/fullblog?id=63": "Braces or Clear Aligners: What Changes?",
+      "/fullblog?id=shifting-teeth-causes-warning-signs": "New Gaps and Shifting Teeth in Adults"
+    }
+  },
+  "/Laser-Dentistry-Treatment-In-Vizianagaram": {
+    "id": "S10",
+    "title": "Laser Dentistry in Vizianagaram | Apple Dental",
+    "desc": "Learn when a laser may be used in dental care, what determines suitability and how it compares with conventional gum treatment.",
+    "h1": "Laser Dentistry in Vizianagaram",
+    "kind": "service",
+    "intro": "A dental laser delivers focused light to a selected area. In some procedures it can be one of the tools used to manage soft tissue. The diagnosis determines the treatment needed.",
+    "subheading": "Choosing the right approach",
+    "body": "Ask which part of the procedure would involve a laser, what alternatives exist and what the expected benefit is for your particular condition. Gum health, the area being treated and previous care all matter.",
+    "icon": "laser.png",
+    "card": 9,
+    "picture": "s4.png",
+    "faq": [
+      {
+        "q": "Can a laser treat every gum problem?",
+        "a": "No. Removing deposits, improving home care and arranging follow-up may still be central to treatment."
+      },
+      {
+        "q": "Will I need an anaesthetic?",
+        "a": "That depends on the area and procedure. Ask the dentist about comfort measures before starting."
+      },
+      {
+        "q": "Does a laser always mean faster healing?",
+        "a": "No. Healing depends on the procedure and individual factors. Ask what recovery is typical for your plan."
+      },
+      {
+        "q": "Can I choose another method?",
+        "a": "Ask how conventional instruments would be used and how the options compare for your diagnosis."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=70": "Laser Dentistry Uses and Limitations",
+      "/fullblog?id=advanced-laser-dentistry": "Bleeding Gums: When Might a Laser Be Used?"
+    }
+  },
+  "/Teeth-Whitening-Treatment-In-Vizianagaram": {
+    "id": "S11",
+    "title": "Teeth Whitening in Vizianagaram | Apple Dental",
+    "desc": "Understand the difference between cleaning and whitening, what causes uneven colour and how sensitivity and dental work affect the plan.",
+    "h1": "Teeth Whitening in Vizianagaram",
+    "kind": "service",
+    "intro": "Professional teeth whitening can lighten natural teeth. It does not change the colour of fillings, crowns or veneers in the same way. A dental check helps identify what caused the discolouration.",
+    "subheading": "What happens before whitening",
+    "body": "The dentist examines the teeth and gums, notes existing restorations and discusses sensitivity. Polishing may address some surface staining. If whitening is suitable, the team explains how the selected product is used and reviewed.",
+    "icon": "tooth-whitening.png",
+    "card": 10,
+    "picture": "s7.png",
+    "faq": [
+      {
+        "q": "Will a cleaning make my teeth whiter?",
+        "a": "Removing surface deposits may make teeth look brighter. Whitening changes the shade of natural teeth."
+      },
+      {
+        "q": "Can I whiten just one darker tooth?",
+        "a": "A single dark tooth needs examination, particularly after an injury. The cause determines the approach."
+      },
+      {
+        "q": "Is sensitivity possible?",
+        "a": "Yes. Discuss previous sensitivity before treatment and tell the clinic if symptoms persist."
+      },
+      {
+        "q": "Will every tooth reach the same shade?",
+        "a": "Existing dental work and different types of staining can lead to uneven results. Ask about those limits first."
+      }
+    ],
+    "related": {
+      "/Dental-Veneers-Treatment-In-Vizianagaram": "Dental Veneers",
+      "/fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference": "Teeth Cleaning vs Whitening",
+      "/fullblog?id=86": "Professional Teeth Whitening and Sensitivity",
+      "/fullblog?id=fluorosis-stain-removal": "White or Brown Marks on Teeth and Fluorosis"
+    }
+  },
+  "/Smile-Makeover-Treatment-In-Vizianagaram": {
+    "id": "S12",
+    "title": "Smile Makeover in Vizianagaram | Apple Dental",
+    "desc": "Plan changes to tooth colour, position or shape. Compare smaller repairs, whitening, aligners and veneers with a dentist in Vizianagaram.",
+    "h1": "Smile Makeover in Vizianagaram",
+    "kind": "service",
+    "intro": "A smile makeover is a plan built around the change you want to see. It might involve one tooth or several. A dental examination helps separate cosmetic goals from problems that first need treatment.",
+    "subheading": "Setting priorities",
+    "body": "Point out the gap, uneven edge or colour difference that bothers you most. The dentist checks the bite and gums and compares possible changes, how much tooth structure each would affect and the order of care.",
+    "icon": "smiling.png",
+    "card": 11,
+    "picture": "s5.png",
+    "faq": [
+      {
+        "q": "Do I need veneers on several teeth?",
+        "a": "No. A single repair or a different approach may address your main concern."
+      },
+      {
+        "q": "Could aligners close a gap?",
+        "a": "They may help when tooth position is involved. A new or widening gap needs a gum and bite assessment first."
+      },
+      {
+        "q": "Can I bring an example photograph?",
+        "a": "Yes. Use it to explain what you like. Another person’s result cannot predict your own."
+      },
+      {
+        "q": "How should I plan around an event?",
+        "a": "Mention the date early so the dentist can explain what is realistic without rushing healing or review visits."
+      }
+    ],
+    "related": {
+      "/Clear-Aligners-In-Vizianagaram": "Clear Aligners",
+      "/fullblog?id=teeth-gap-closure-smile-makeover-success-story": "Closing a Gap Between Front Teeth"
+    }
+  },
+  "/Gum-Care-Treatment-In-Vizianagaram": {
+    "id": "S13",
+    "title": "Gum Care and Treatment in Vizianagaram | Apple Dental",
+    "desc": "Find out why gums may bleed and how plaque removal, deeper cleaning and follow-up checks fit into gum care in Vizianagaram.",
+    "h1": "Gum Care and Treatment in Vizianagaram",
+    "kind": "service",
+    "intro": "Bleeding, swelling or persistent bad breath can be signs of gum disease. A gum assessment checks for inflammation and whether the tissues supporting the teeth have been affected.",
+    "subheading": "What a gum assessment covers",
+    "body": "The team checks plaque and tartar, measures the spaces beside the teeth and checks for movement. Professional cleaning and advice on cleaning between teeth may be enough for some people. Others need treatment below the gum line.",
+    "icon": "gumcare.png",
+    "card": 12,
+    "picture": "s11.png",
+    "faq": [
+      {
+        "q": "Why do my gums bleed when brushing?",
+        "a": "Plaque near the gum line can cause inflammation. Repeated bleeding deserves a dental examination."
+      },
+      {
+        "q": "Is scaling the same as deep cleaning?",
+        "a": "Scaling removes hard deposits. Deeper cleaning may be needed below the gum line when pockets are present."
+      },
+      {
+        "q": "When is a surgical review useful?",
+        "a": "A review may be appropriate if deep pockets remain or gum support continues to change after initial care."
+      },
+      {
+        "q": "What if an adult tooth feels loose?",
+        "a": "Seek an urgent dental assessment. Mention any recent injury, sudden movement or swelling when contacting the clinic."
+      }
+    ],
+    "related": {
+      "/Gum-Surgery-Treatment-In-Vizianagaram": "Gum Surgery",
+      "/fullblog?id=how-to-stop-bleeding-gums": "Why Do My Gums Bleed When I Brush?",
+      "/fullblog?id=73": "Early Signs of Gum Disease",
+      "/fullblog?id=62": "What Happens During Teeth Cleaning?",
+      "/fullblog?id=85": "Toothpicks and Safer Ways to Clean Between Teeth",
+      "/fullblog?id=food-stuck-between-teeth-interdental-brush": "Food Stuck Between Teeth and Interdental Brushes",
+      "/fullblog?id=bad-breath-causes-treatment-prevention-vizianagaram": "Persistent Bad Breath After Brushing",
+      "/fullblog?id=loose-front-teeth-gum-disease-treatment": "A Loose Front Tooth in an Adult"
+    },
+    "cleaning": [
+      "/fullblog?id=73",
+      "/fullblog?id=62",
+      "/fullblog?id=85",
+      "/fullblog?id=food-stuck-between-teeth-interdental-brush"
+    ]
+  },
+  "/Teeth-Jewellery-Treatment-In-Vizianagaram": {
+    "id": "S14",
+    "title": "Tooth Jewellery in Vizianagaram | Apple Dental",
+    "desc": "Read about the risks of tooth gems, how they affect cleaning and what to do if an existing decoration becomes loose or uncomfortable.",
+    "h1": "Tooth Jewellery in Vizianagaram",
+    "kind": "service",
+    "intro": "Tooth jewellery is a cosmetic decoration attached to a tooth. It has no dental health benefit. The American Dental Association advises against tooth gems because they can increase the risk of decay and gum problems.",
+    "subheading": "What to check before deciding",
+    "body": "A decoration can trap plaque and complicate cleaning around its edges. Discuss the condition of the enamel and gums, possible damage and the option of leaving the tooth unchanged. Avoid attaching jewellery yourself.",
+    "icon": "smile.png",
+    "card": 13,
+    "picture": "s6.png",
+    "faq": [
+      {
+        "q": "Is a tooth gem a filling?",
+        "a": "No. It is decorative and cannot repair a damaged tooth or treat a cavity."
+      },
+      {
+        "q": "Can I use household glue?",
+        "a": "No. Do not use household adhesives or home kits on teeth. Ask a dentist to check any existing attachment."
+      },
+      {
+        "q": "What if it feels loose?",
+        "a": "Avoid pulling at it and contact a dentist for assessment. A loose piece can come away unexpectedly."
+      },
+      {
+        "q": "Can a dentist check an old gem?",
+        "a": "A dentist can examine the surrounding enamel and gum and discuss whether professional removal is appropriate."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=food-stuck-between-teeth-interdental-brush": "Food Stuck Between Teeth and Interdental Brushes"
+    }
+  },
+  "/Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram": {
+    "id": "S15",
+    "title": "Children’s Dentist in Vizianagaram | Apple Dental",
+    "desc": "Prepare for a child’s dental visit in Vizianagaram, from the first tooth and brushing questions to cavity prevention and follow-up.",
+    "h1": "Children’s Dental Care in Vizianagaram",
+    "kind": "service",
+    "intro": "A child’s dental check-up looks at the teeth, gums and how the bite is developing. It is also a chance for parents to ask about brushing, eating habits and ways to reduce the risk of decay.",
+    "subheading": "Preparing for a first visit",
+    "body": "Tell the team your child’s age and what you have noticed. A short, calm explanation can help your child know what to expect. Bring a list of medicines and mention any difficult previous visits.",
+    "icon": "child.png",
+    "card": 14,
+    "picture": "s1.png",
+    "faq": [
+      {
+        "q": "When should a first check-up happen?",
+        "a": "Arrange a visit within six months of the first tooth appearing and by the first birthday."
+      },
+      {
+        "q": "Do baby teeth with cavities need care?",
+        "a": "Yes. A dentist can assess discomfort, the extent of decay and how long the tooth is likely to remain."
+      },
+      {
+        "q": "Will every child need a procedure?",
+        "a": "No. Many visits focus on examination, prevention and guidance for parents."
+      },
+      {
+        "q": "What if my child is nervous?",
+        "a": "Mention this when arranging the visit. Tell the team what has helped your child feel comfortable in similar situations."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=81": "Is Chewing Gum Good or Bad for Teeth?",
+      "/fullblog?id=mouth-breathing-face-teeth": "Mouth Breathing in Children and Dental Health"
+    }
+  },
+  "/Head-Neck-Treatment-In-Vizianagaram": {
+    "id": "S16",
+    "title": "Head and Neck Consultation in Vizianagaram | Apple Dental",
+    "desc": "Learn when a persistent mouth ulcer, swelling or neck lump needs examination, what to bring and how a specialist referral may be arranged.",
+    "h1": "Head and Neck Assessment in Vizianagaram",
+    "kind": "core",
+    "intro": "A persistent mouth sore, unexplained lump or change around the jaw deserves a clinical assessment. The first step is to establish where the problem is and whether specialist care is needed.",
+    "subheading": "When to seek care",
+    "body": "An ulcer lasting more than three weeks, a persistent lump or a red or white patch needs assessment by a dentist or doctor. If mouth or neck swelling affects breathing or swallowing, seek emergency medical care now. Do not wait for an online reply.",
+    "icon": "pain.png",
+    "card": 15,
+    "picture": "s3.png",
+    "faq": [
+      {
+        "q": "Does a persistent ulcer mean cancer?",
+        "a": "Many conditions can cause an ulcer. An examination is important because symptoms alone cannot establish the cause."
+      },
+      {
+        "q": "Should I wait if a lump does not hurt?",
+        "a": "No. Arrange an assessment for an unexplained lump even if it is painless."
+      },
+      {
+        "q": "What records are useful?",
+        "a": "Bring any referral letter, previous scans and reports. Note when the change began and whether it is growing."
+      },
+      {
+        "q": "Where would surgery take place?",
+        "a": "The treating specialist determines whether a procedure is needed and which facility is appropriate. Ask about the referral pathway."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/fullblog?id=mouth-ulcer-that-wont-heal-warning-signs-causes-treatment-vizianagaram": "A Mouth Ulcer That Does Not Heal",
+      "/fullblog?id=Black-Gum-Treatment": "Dark Gums: Natural Colour or a New Change?"
+    }
+  },
+  "/Ehs-Treatment-In-Vizianagaram": {
+    "id": "S17",
+    "title": "EHS Dental Enquiries in Vizianagaram | Apple Dental",
+    "desc": "Find out what to confirm about the Employees Health Scheme before a dental visit in Vizianagaram, including documents and authorisation.",
+    "h1": "EHS Dental Enquiries in Vizianagaram",
+    "kind": "core",
+    "intro": "If you plan to use the Employees Health Scheme (EHS), check the current requirements for your treatment before travelling. A dental appointment and scheme authorisation are separate steps.",
+    "subheading": "What to confirm before a visit",
+    "body": "Ask the scheme administrator about eligibility, the participating facility and whether your proposed treatment needs prior authorisation. Ask the clinic which documents to bring and how to present them securely.",
+    "icon": "ehs.png",
+    "card": 16,
+    "faq": [
+      {
+        "q": "Does an appointment confirm coverage?",
+        "a": "No. An appointment is a request for a visit. The scheme determines eligibility and approval."
+      },
+      {
+        "q": "Are all dental procedures included?",
+        "a": "Coverage depends on the current rules and the proposed procedure. Confirm your specific case with the scheme administrator."
+      },
+      {
+        "q": "Should I upload an identity card?",
+        "a": "Do not place identity numbers or documents in the general enquiry box. Ask how the clinic accepts records securely."
+      },
+      {
+        "q": "Who can explain a referral?",
+        "a": "The referring clinician can explain the purpose of the visit. The scheme administrator can clarify its authorisation requirements."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/appointment": "Request a Dental Appointment"
+    }
+  },
+  "/Contact": {
+    "id": "S18",
+    "title": "Contact Apple Dental Specialities | Vizianagaram",
+    "desc": "Find Apple Dental Specialities on Phool Baugh Road near Ambatisatram Junction, Vizianagaram. Get directions, contact reception or request a visit.",
+    "h1": "Contact Apple Dental Specialities",
+    "kind": "core",
+    "intro": "Find us at D.No. 22-1-10, 1st Floor, A.G. Complex, Phool Baugh Road, near Ambatisatram Junction, Vizianagaram, Andhra Pradesh 535002.",
+    "subheading": "Contact reception",
+    "body": "For directions or help with an appointment, use the contact options below. For a preferred date and time, use the appointment form. Please keep identity documents and medical reports out of general messages.",
+    "faq": [
+      {
+        "q": "Which landmark is nearby?",
+        "a": "The clinic is near Ambatisatram Junction on Phool Baugh Road. Look for A.G. Complex."
+      },
+      {
+        "q": "Does the contact form reserve a visit?",
+        "a": "No. It sends an enquiry. Use the appointment form to request a date and time."
+      }
+    ],
+    "related": {
+      "/appointment": "Request a Dental Appointment",
+      "/doctor": "Meet Our Dental Team",
+      "/fullblog?id=68": "Jaw Locking and Difficulty Opening the Mouth",
+      "/fullblog?id=morning-jaw-pain-caused-by-teeth-grinding": "Morning Jaw Pain and Teeth Grinding"
+    }
+  },
+  "/terms": {
+    "id": "S19",
+    "title": "Terms and Conditions | Apple Dental Specialities",
+    "desc": "Read the website terms for Apple Dental Specialities, Vizianagaram, including conditions for using this site and links to other websites.",
+    "h1": "Terms and Conditions",
+    "kind": "core",
+    "intro": "These terms describe how the Apple Dental Specialities website may be used.",
+    "subheading": "Questions about the website",
+    "body": "For questions about these terms, use the clinic’s contact page. Please identify the section you are asking about.",
+    "faq": [
+      {
+        "q": "Where can I ask a question about this page?",
+        "a": "Contact the clinic and include the heading of the relevant section."
+      },
+      {
+        "q": "Where is the privacy notice?",
+        "a": "The Privacy Policy explains how the website handles information."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/privacy": "Privacy Policy"
+    }
+  },
+  "/privacy": {
+    "id": "S20",
+    "title": "Privacy Policy | Apple Dental Specialities",
+    "desc": "Read the Apple Dental Specialities website privacy policy and find the clinic’s contact route for questions about the information you share.",
+    "h1": "Privacy Policy",
+    "kind": "core",
+    "intro": "This page explains the privacy policy for the Apple Dental Specialities website.",
+    "subheading": "Questions about privacy",
+    "body": "For privacy questions, contact the clinic and describe your request briefly. Please do not include identity documents or detailed medical information in a general enquiry.",
+    "faq": [
+      {
+        "q": "Can I ask how information is handled?",
+        "a": "Yes. Contact the clinic with your question about this policy."
+      },
+      {
+        "q": "Should I send medical records through a general enquiry?",
+        "a": "Ask the clinic about an appropriate secure way to share records first."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/terms": "Terms and Conditions"
+    }
+  },
+  "/fullblog?id=81": {
+    "id": "B21",
+    "title": "Is Chewing Gum Good or Bad for Teeth? | Apple Dental",
+    "desc": "The effect of chewing gum depends on sugar, frequency and jaw comfort. Sugar-free gum can stimulate saliva after a meal.",
+    "h1": "Is Chewing Gum Good or Bad for Teeth?",
+    "kind": "article",
+    "intro": "The effect of chewing gum depends on sugar, frequency and jaw comfort. Sugar-free gum can stimulate saliva after a meal.",
+    "record_key": "81",
+    "datePublished": "2026-01-21",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "Chewing gum is optional. If you enjoy it, consider how often you chew and whether your jaw feels uncomfortable."
+    ],
+    "te": {
+      "h": "చూయింగ్ గమ్ నమలడం పళ్లకు మంచిదా?",
+      "q": "బ్రష్ చేయడానికి బదులు గమ్ నమలవచ్చా?",
+      "a": "లేదు. పళ్ల మధ్య, అన్ని ఉపరితలాలపై ఉన్న మురికిని గమ్ తొలగించలేదు. బ్రష్ చేయడం, పళ్ల మధ్య శుభ్రం చేసుకోవడం కొనసాగించండి.",
+      "intro": "చూయింగ్ గమ్‌లో చక్కెర ఉందా, ఎంతసేపు నములుతున్నారు అనే విషయాలు ముఖ్యం. గమ్ నమలడం బ్రష్ చేయడానికి ప్రత్యామ్నాయం కాదు.",
+      "paragraphs": [
+        "గమ్ నమలడం అవసరం లేదు. అలవాటు ఉంటే ఎంత తరచుగా నములుతున్నారు, దవడకు ఇబ్బంది కలుగుతోందా అని గమనించండి."
+      ],
+      "extra": [
+        {
+          "q": "షుగర్ ఫ్రీ గమ్ పళ్లకు ఉపయోగపడుతుందా?",
+          "a": "భోజనం తర్వాత నమిలితే లాలాజలం పెరిగి ఆమ్లాల ప్రభావం తగ్గడానికి సహాయపడవచ్చు. చక్కెర కలిపారో లేదో లేబుల్ చూడండి."
+        }
+      ]
+    },
+    "cover_file": "697069ba346b0_1768974778.png",
+    "cover_alt": "A person blowing a bubble with chewing gum",
+    "source": "https://www.ada.org/resources/ada-library/oral-health-topics/chewing-gum",
+    "faq": [
+      {
+        "q": "Can gum replace brushing?",
+        "a": "No. Chewing gum cannot clean all tooth surfaces or remove deposits between teeth. Keep brushing and cleaning between teeth."
+      },
+      {
+        "q": "Can sugar-free gum help protect teeth?",
+        "a": "Chewing it after a meal can increase saliva, which helps neutralise acids. Check the label for added sugar."
+      }
+    ],
+    "related": {
+      "/Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram": "Children’s Dental Care",
+      "/fullblog?id=morning-jaw-pain-caused-by-teeth-grinding": "Morning Jaw Pain and Teeth Grinding"
+    }
+  },
+  "/fullblog?id=79": {
+    "id": "B22",
+    "title": "Wisdom Tooth Pain and When to Seek Care | Apple Dental",
+    "desc": "A painful gum behind the last molar may be difficult to clean. An examination can show whether a wisdom tooth is involved.",
+    "h1": "Wisdom Tooth Pain and When to Seek Care",
+    "kind": "article",
+    "intro": "A painful gum behind the last molar may be difficult to clean. An examination can show whether a wisdom tooth is involved.",
+    "record_key": "79",
+    "datePublished": "2026-01-02",
+    "category": "wisdom tooth",
+    "authorName": "Dr. Kalyan Chakravarty",
+    "paragraphs": [
+      "Food can collect around a partly erupted wisdom tooth. Mention repeated pain or swelling at the back of the jaw and any difficulty cleaning there."
+    ],
+    "te": {
+      "h": "జ్ఞానదంతం నొప్పికి ఎప్పుడు వైద్యుడిని కలవాలి?",
+      "q": "నొప్పి వస్తే పన్ను తీయాల్సిందేనా?",
+      "a": "అవసరం ఉండకపోవచ్చు. దంతం ఉన్న తీరు, చిగురు, ఇన్ఫెక్షన్‌ను వైద్యుడు పరిశీలిస్తారు. వాపు పెరిగినా, జ్వరం వచ్చినా, నోరు తెరవడం కష్టమైనా అత్యవసర చికిత్స పొందండి.",
+      "intro": "చివరి పంటి వెనుక నొప్పికి కారణం తెలుసుకోవడానికి పరీక్ష అవసరం. వాపు పెరిగినా, జ్వరం వచ్చినా వెంటనే వైద్య సహాయం తీసుకోండి.",
+      "paragraphs": [
+        "సగం మాత్రమే బయటకు వచ్చిన జ్ఞానదంతం చుట్టూ ఆహారం ఇరుక్కోవచ్చు. అక్కడ తరచూ నొప్పి, వాపు లేదా శుభ్రం చేయడంలో ఇబ్బంది ఉంటే చెప్పండి."
+      ],
+      "extra": [
+        {
+          "q": "పన్ను తీసేటప్పుడు ఏం జరుగుతుంది?",
+          "a": "ఆ భాగానికి మత్తు ఎలా ఇస్తారు, పంటి స్థానం చికిత్సపై ఎలాంటి ప్రభావం చూపుతుందో అడగండి. వాడుతున్న మందులు, ఆరోగ్య సమస్యలు ముందే చెప్పండి."
+        },
+        {
+          "q": "కోలుకోవడానికి ఎంత సమయం పడుతుంది?",
+          "a": "పన్ను తీయడంలో ఉన్న సంక్లిష్టత, మత్తుమందును బట్టి సమయం మారుతుంది. తిరిగి పనికి ఎప్పుడు వెళ్లాలి, తీసిన చోట ఎలాంటి జాగ్రత్తలు అవసరమో అడగండి."
+        }
+      ]
+    },
+    "cover_file": "69577764e0770_1767339876.png",
+    "cover_alt": "Illustration of an angled wisdom tooth pressing against the last molar",
+    "source": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/",
+    "faq": [
+      {
+        "q": "Does pain mean removal is the only option?",
+        "a": "No. The dentist checks the tooth position, gum and any infection. Seek urgent care for increasing swelling, fever or difficulty opening the mouth."
+      },
+      {
+        "q": "What can I expect during removal?",
+        "a": "Ask how the area will be numbed and how the tooth’s position affects the procedure. Tell the dentist about medicines and health conditions before treatment."
+      },
+      {
+        "q": "How long will recovery take?",
+        "a": "Recovery varies with the difficulty of removal and the anaesthetic used. Ask when to return to work and how to care for the area."
+      }
+    ],
+    "related": {
+      "/Tooth-Extraction-Treatment-In-Vizianagaram": "Tooth Extraction",
+      "/fullblog?id=impacted-wisdom-tooth": "Upper Wisdom Tooth Removal and Eye Concerns"
+    }
+  },
+  "/fullblog?id=73": {
+    "id": "B23",
+    "title": "Early Signs of Gum Disease | Apple Dental",
+    "desc": "Bleeding when brushing, swollen gums or persistent bad breath can be early signs of gum disease. A gum check can identify the changes.",
+    "h1": "Early Signs of Gum Disease",
+    "kind": "article",
+    "intro": "Bleeding when brushing, swollen gums or persistent bad breath can be early signs of gum disease. A gum check can identify the changes.",
+    "record_key": "73",
+    "datePublished": "2025-12-09",
+    "category": "Bad breath treatment",
+    "paragraphs": [
+      "Plaque can irritate gums. Look for puffiness around particular teeth and note whether bleeding recurs during cleaning."
+    ],
+    "te": {
+      "h": "చిగుళ్ల వ్యాధి తొలి సంకేతాలు",
+      "q": "నొప్పి లేకపోయినా చిగుళ్ల వాపు ఉండవచ్చా?",
+      "a": "అవును. నొప్పి లేకపోయినా తరచూ రక్తం వస్తే చూపించండి. పళ్లపై పేరుకున్న మురికి, పళ్లకు ఆధారం తగ్గిందేమో వైద్యుడు పరిశీలిస్తారు.",
+      "intro": "నొప్పి లేకపోయినా చిగుళ్ల సమస్య ఉండవచ్చు. బ్రష్ చేసేటప్పుడు తరచూ రక్తం వస్తే దంత వైద్యుడిని సంప్రదించండి.",
+      "paragraphs": [
+        "ఎందుకు జరుగుతుంది: పళ్లపై పేరుకుపోయిన బ్యాక్టీరియా (Plaque) వల్ల చిగుళ్లు సున్నితంగా మారి రక్తం వస్తుంది."
+      ]
+    },
+    "source": "https://www.nhs.uk/conditions/gum-disease/",
+    "faq": [
+      {
+        "q": "Can gums be inflamed without pain?",
+        "a": "Yes. Repeated bleeding deserves attention even if the teeth feel comfortable. A dentist can check for deposits and loss of support."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=how-to-stop-bleeding-gums": "Why Do My Gums Bleed When I Brush?"
+    }
+  },
+  "/fullblog?id=71": {
+    "id": "B24",
+    "title": "What If Tooth Pain Stops Before a Root Canal? | Apple Dental",
+    "desc": "Tooth pain may ease even when the underlying problem remains. Keep the planned assessment if a dentist has advised root canal treatment.",
+    "h1": "What If Tooth Pain Stops Before a Root Canal?",
+    "kind": "article",
+    "intro": "Tooth pain may ease even when the underlying problem remains. Keep the planned assessment if a dentist has advised root canal treatment.",
+    "record_key": "71",
+    "datePublished": "2025-11-27",
+    "category": "root canal",
+    "paragraphs": [
+      "Make a note of when the pain started, when it eased and whether it returned. A change in pain alone cannot tell you what happened inside the tooth."
+    ],
+    "te": {
+      "h": "రూట్ కెనాల్‌కు ముందే పంటి నొప్పి ఆగిపోతే?",
+      "q": "నొప్పిని బట్టి పన్నును కాపాడగలమో చెప్పగలమా?",
+      "a": "లేదు. పరీక్ష, ఎక్స్‌రేలతో పంటి వేరు పరిస్థితి, ఆరోగ్యంగా మిగిలిన పంటి భాగం గురించి తెలుసుకోవచ్చు.",
+      "intro": "పంటి నొప్పి తగ్గినా సమస్య పూర్తిగా తగ్గిందని చెప్పలేం. వైద్యుడు సూచించిన పరీక్షకు వెళ్లండి.",
+      "paragraphs": [
+        "నొప్పి ఎప్పుడు మొదలైంది, ఎప్పుడు తగ్గింది, మళ్లీ వచ్చిందా అని గమనించండి. నొప్పిలో మార్పుతోనే పంటి లోపల ఏమైందో చెప్పలేం."
+      ],
+      "extra": [
+        {
+          "q": "రూట్ కెనాల్ చికిత్స మధ్యలో ఏం చేస్తారు?",
+          "a": "వైద్యుడు తాత్కాలిక ఫిల్లింగ్ వేయవచ్చు. పన్నును ఎలా కాపాడుకోవాలి, చికిత్స పూర్తి చేయడానికి మళ్లీ ఎప్పుడు రావాలి అని అడగండి."
+        },
+        {
+          "q": "నొప్పిని ఎలా తగ్గిస్తారు?",
+          "a": "సాధారణంగా ఆ భాగానికి మత్తు ఇస్తారు. గతంలో మత్తు సరిగా పనిచేయకపోతే చెప్పండి. మత్తు తగ్గాక ఎలా ఉంటుందో అడగండి."
+        }
+      ]
+    },
+    "source": "https://www.nhs.uk/tests-and-treatments/root-canal-treatment/",
+    "faq": [
+      {
+        "q": "Can I tell from the pain whether the tooth can be saved?",
+        "a": "No. Examination and X-rays help determine the condition of the root and how much healthy tooth remains."
+      },
+      {
+        "q": "What happens between root canal visits?",
+        "a": "The dentist may put in a temporary filling. Ask how to protect the tooth and when to come back to finish treatment."
+      },
+      {
+        "q": "How is discomfort managed?",
+        "a": "Local anaesthetic is usually used. Discuss any prior difficulty getting numb and what to expect after the anaesthetic wears off."
+      }
+    ],
+    "related": {
+      "/Rootcanal-Treatment-In-Vizianagaram": "Root Canal Treatment",
+      "/fullblog?id=why-does-my-tooth-hurt-when-i-chew": "Why Does My Tooth Hurt When I Chew?"
+    }
+  },
+  "/fullblog?id=70": {
+    "id": "B25",
+    "title": "Laser Dentistry Uses and Limitations | Apple Dental",
+    "desc": "A laser is one instrument a dentist may use for selected procedures. Its value depends on the tissue involved and the intended result.",
+    "h1": "Laser Dentistry Uses and Limitations",
+    "kind": "article",
+    "intro": "A laser is one instrument a dentist may use for selected procedures. Its value depends on the tissue involved and the intended result.",
+    "record_key": "70",
+    "datePublished": "2025-11-26",
+    "category": "Teeth Whitening",
+    "paragraphs": [
+      "For gum problems, ask whether cleaning with conventional instruments would meet the same goal and what additional benefit a laser might offer."
+    ],
+    "te": {
+      "h": "లేజర్ దంత చికిత్స ఎలా ఉపయోగపడుతుంది?",
+      "q": "లేజర్ వాడితే అసలు నొప్పి ఉండదా?",
+      "a": "నొప్పి ఉండదని హామీ ఇవ్వలేం. మత్తు మందు అవసరమా, ఇతర పద్ధతులు ఏమిటి, చికిత్స తర్వాత ఎలాంటి జాగ్రత్తలు తీసుకోవాలో అడగండి.",
+      "short": true,
+      "intro": "కొన్ని దంత చికిత్సల్లో లేజర్ వాడవచ్చు. ఏ చికిత్స సరిపోతుందో పరీక్షను బట్టి నిర్ణయిస్తారు. నొప్పి నియంత్రణ గురించి వైద్యుడిని అడగండి.",
+      "paragraphs": []
+    },
+    "source": "https://www.perio.org/press-release/american-academy-of-periodontology-publishes-proceedings-from-best-evidence-consensus-meeting-on-lasers/",
+    "faq": [
+      {
+        "q": "Does a laser make treatment painless?",
+        "a": "No method can promise that. Ask about anaesthesia, other instruments and what recovery may involve."
+      }
+    ],
+    "related": {
+      "/Laser-Dentistry-Treatment-In-Vizianagaram": "Laser Dentistry",
+      "/fullblog?id=advanced-laser-dentistry": "Bleeding Gums: When Might a Laser Be Used?"
+    }
+  },
+  "/fullblog?id=68": {
+    "id": "B26",
+    "title": "Jaw Locking and Difficulty Opening the Mouth | Apple Dental",
+    "desc": "Jaw locking can interfere with eating and speaking. A clinician can check the joint, muscles and other possible causes.",
+    "h1": "Jaw Locking and Difficulty Opening the Mouth",
+    "kind": "article",
+    "intro": "Jaw locking can interfere with eating and speaking. A clinician can check the joint, muscles and other possible causes.",
+    "record_key": "68",
+    "datePublished": "2025-11-19",
+    "category": "Orthodontic Treatment",
+    "paragraphs": [
+      "Tell the clinician whether opening, closing or both are affected, whether there was an injury and whether the jaw has locked before."
+    ],
+    "te": {
+      "h": "దవడ బిగుసుకుపోతే ఏం చేయాలి?",
+      "q": "నోరు బలవంతంగా తెరవాలా?",
+      "a": "వద్దు. దవడ చిక్కుకుపోయినా, గాయమైనా, తినడం లేదా తాగడం కష్టమైనా వెంటనే వైద్య సహాయం పొందండి.",
+      "short": true,
+      "intro": "దవడ బిగుసుకుపోతే బలవంతంగా తెరవకండి. తినడం లేదా తాగడం కష్టమైతే వెంటనే వైద్య సహాయం తీసుకోండి.",
+      "paragraphs": []
+    },
+    "source": "https://www.nidcr.nih.gov/health-info/tmd",
+    "faq": [
+      {
+        "q": "Should I force the jaw open?",
+        "a": "Do not force it. Seek urgent care if the jaw is stuck, an injury is involved or you cannot eat or drink normally."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/fullblog?id=morning-jaw-pain-caused-by-teeth-grinding": "Morning Jaw Pain and Teeth Grinding"
+    }
+  },
+  "/fullblog?id=66": {
+    "id": "B27",
+    "title": "Missing Teeth: Implant, Bridge or Denture? | Apple Dental",
+    "desc": "An implant, a bridge and a removable denture support replacement teeth in different ways. The surrounding teeth and gums influence the choice.",
+    "h1": "Missing Teeth: Implant, Bridge or Denture?",
+    "kind": "article",
+    "intro": "An implant, a bridge and a removable denture support replacement teeth in different ways. The surrounding teeth and gums influence the choice.",
+    "record_key": "66",
+    "datePublished": "2025-10-28",
+    "category": "Dental Implants",
+    "paragraphs": [
+      "An implant provides support in the jaw. A bridge spans a gap using support on either side. A removable denture is taken out for cleaning. Ask how each choice would affect your bite."
+    ],
+    "te": {
+      "h": "పన్ను పోయినప్పుడు ఏ మార్గాలు ఉన్నాయి?",
+      "q": "రూపంతో పాటు ఇంకేం పోల్చాలి?",
+      "a": "కృత్రిమ పన్నుకు ఆధారం ఏమిటి, ఎలా శుభ్రం చేయాలి, పక్క పళ్లకు చికిత్స అవసరమా అని అడగండి.",
+      "short": true,
+      "intro": "పన్ను పోయినప్పుడు ఇంప్లాంట్, బ్రిడ్జ్ లేదా తీసి పెట్టుకునే కృత్రిమ దంతాలను పరిశీలించవచ్చు. వాటి సంరక్షణ గురించి అడగండి.",
+      "paragraphs": []
+    },
+    "source": "https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/",
+    "faq": [
+      {
+        "q": "What should I compare besides appearance?",
+        "a": "Discuss how each option is supported, how to clean it and whether other teeth would need treatment."
+      }
+    ],
+    "related": {
+      "/Dental-Implants-Treatment-In-Vizianagaram": "Dental Implants",
+      "/fullblog?id=87": "What Can Change After Losing a Tooth?"
+    }
+  },
+  "/fullblog?id=63": {
+    "id": "B28",
+    "title": "Braces or Clear Aligners: What Changes? | Apple Dental",
+    "desc": "Braces stay attached to the teeth. Clear aligners can be removed for meals and cleaning. Both need a treatment plan and follow-up.",
+    "h1": "Braces or Clear Aligners: What Changes?",
+    "kind": "article",
+    "intro": "Braces stay attached to the teeth. Clear aligners can be removed for meals and cleaning. Both need a treatment plan and follow-up.",
+    "record_key": "63",
+    "datePublished": "2025-09-22",
+    "category": "Aligners",
+    "paragraphs": [
+      "With fixed braces, ask how to clean around brackets and wires. With removable trays, plan for meals, cleaning and the prescribed hours of wear."
+    ],
+    "te": {
+      "h": "బ్రేసెస్, అలైనర్ల మధ్య తేడా ఏమిటి?",
+      "q": "రోజూ వాడటానికి ఏది సులభం?",
+      "a": "బ్రేసెస్ చుట్టూ శుభ్రం చేయాలి. అలైనర్లు సూచించిన సమయం పాటు ధరించాలి. పళ్లు ఎలా కదలాలనే దాన్ని బట్టి వైద్యుడు తగిన పద్ధతి సూచిస్తారు.",
+      "short": true,
+      "intro": "బ్రేసెస్ పళ్లకు అమర్చి ఉంటాయి. అలైనర్లు భోజనం సమయంలో తీసుకోవచ్చు. రెండింటికీ క్రమం తప్పకుండా పరీక్షలు అవసరం.",
+      "paragraphs": []
+    },
+    "source": "https://www.nhs.uk/tests-and-treatments/braces/",
+    "faq": [
+      {
+        "q": "Which is easier to manage?",
+        "a": "Consider cleaning around brackets, wearing trays consistently and attending reviews. The movements needed also influence the choice."
+      },
+      {
+        "q": "Can adults have braces?",
+        "a": "Yes. A dentist can check the teeth and gums and discuss whether braces or aligners could achieve the movements you need."
+      }
+    ],
+    "related": {
+      "/Clear-Aligners-In-Vizianagaram": "Clear Aligners",
+      "/fullblog?id=Invisalign-Aligners-Permanently-Straighten-Your-Teeth": "Will Teeth Stay Straight After Clear Aligners?"
+    }
+  },
+  "/fullblog?id=62": {
+    "id": "B29",
+    "title": "What Happens During Teeth Cleaning? | Apple Dental",
+    "desc": "Professional cleaning removes deposits that brushing may leave behind. The dentist also checks for inflamed gums and areas that are hard to reach.",
+    "h1": "What Happens During Teeth Cleaning?",
+    "kind": "article",
+    "intro": "Professional cleaning removes deposits that brushing may leave behind. The dentist also checks for inflamed gums and areas that are hard to reach.",
+    "record_key": "62",
+    "datePublished": "2025-09-08",
+    "category": "Teeth Cleaning",
+    "paragraphs": [
+      "The examination helps locate plaque and hardened deposits called tartar. The dentist can explain where instruments are needed and demonstrate how to clean hard-to-reach spaces at home."
+    ],
+    "te": {
+      "h": "దంతాల క్లీనింగ్ ఎలా చేస్తారు?",
+      "q": "అందరికీ ఒకే విధంగా క్లీనింగ్ చేస్తారా?",
+      "a": "కాదు. పళ్లపై మురికి ఎంత ఉంది, ఎక్కడ పేరుకుంది, చిగుళ్ల ఆరోగ్యం ఎలా ఉంది అనే వాటిని బట్టి క్లీనింగ్ విధానం మారుతుంది.",
+      "short": true,
+      "intro": "పళ్లపై గట్టిపడిన మురికిని సాధారణ బ్రషింగ్‌తో తొలగించడం కష్టం. చిగుళ్ల పరిస్థితిని బట్టి క్లీనింగ్ విధానం మారుతుంది.",
+      "paragraphs": []
+    },
+    "source": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+    "faq": [
+      {
+        "q": "Do all cleaning visits include the same steps?",
+        "a": "No. The amount and location of deposits and the condition of the gums determine the cleaning needed."
+      },
+      {
+        "q": "Will cleaning whiten my teeth?",
+        "a": "Removing deposits and some surface stains can change how teeth look. Changing the natural shade is a separate discussion."
+      },
+      {
+        "q": "How often will I need cleaning?",
+        "a": "Ask when your gums and deposits should be checked again. Your next visit depends on the findings."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference": "Teeth Cleaning vs Whitening"
+    }
+  },
+  "/appointment": {
+    "id": "S30",
+    "title": "Dental Appointment in Vizianagaram | Apple Dental",
+    "desc": "Request a visit to Apple Dental Specialities in Vizianagaram. Select a preferred date and available time, then send your contact details to the clinic.",
+    "h1": "Request a Dental Appointment",
+    "kind": "core",
+    "intro": "Choose a date to see the available times. Enter your contact details and select the time you prefer. Check the response after submitting your request.",
+    "subheading": "Before you submit",
+    "body": "If you change the date, please choose a time again. The message field is optional. Share only a brief reason for the visit and leave out confidential records.",
+    "faq": [
+      {
+        "q": "What if there are no times available?",
+        "a": "Try another date or contact reception for help."
+      },
+      {
+        "q": "Can I change the time after sending a request?",
+        "a": "Contact reception with the date of the request and ask about availability before travelling."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/doctor": "Meet Our Dental Team"
+    }
+  },
+  "/blogs": {
+    "id": "S31",
+    "title": "Dental Health Articles | Apple Dental Specialities",
+    "desc": "Read Apple Dental Specialities guides to tooth pain, gum care, cleaning, whitening and tooth replacement, with links to related treatments.",
+    "h1": "Dental Articles and Patient Guides",
+    "kind": "core",
+    "intro": "Find answers to questions about your teeth and gums. Start with a symptom, compare two treatments or find out what happens during a dental visit.",
+    "subheading": "Choose a topic",
+    "body": "For pain when chewing, begin with the guide to bite pain. To compare a routine cleaning with whitening, open the guide to tooth colour and surface deposits.",
+    "faq": [
+      {
+        "q": "Can an article diagnose my symptoms?",
+        "a": "An article explains common possibilities. An examination is needed to identify the cause in your case."
+      },
+      {
+        "q": "How do I find an individual treatment?",
+        "a": "Open the treatment directory to see options and request a visit."
+      }
+    ],
+    "related": {
+      "/fullblog?id=why-does-my-tooth-hurt-when-i-chew": "Why Does My Tooth Hurt When I Chew?",
+      "/fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference": "Teeth Cleaning vs Whitening"
+    }
+  },
+  "/doctor": {
+    "id": "S32",
+    "title": "Dentists in Vizianagaram | Apple Dental Specialities",
+    "desc": "Meet the dental team at Apple Dental Specialities in Vizianagaram and find the appointment request page for a visit.",
+    "h1": "Meet Our Dental Team",
+    "kind": "core",
+    "intro": "Meet the clinical and support team at Apple Dental Specialities. If you are unsure which appointment to request, tell reception the main concern you would like assessed.",
+    "subheading": "Who you will see",
+    "body": "The team can help direct your enquiry. If you are returning for treatment, mention the clinician you saw and the date of the visit when you contact reception.",
+    "faq": [
+      {
+        "q": "Can I ask for a particular dentist?",
+        "a": "You can tell reception whom you would like to see. The clinic can confirm availability."
+      },
+      {
+        "q": "Do I need a referral for a first enquiry?",
+        "a": "You can contact reception directly. Bring a referral letter if you already have one."
+      }
+    ],
+    "related": {
+      "/appointment": "Request a Dental Appointment",
+      "/service": "Dental Treatments in Vizianagaram"
+    }
+  },
+  "/gallery": {
+    "id": "S33",
+    "title": "Dental Treatment Gallery | Apple Dental Vizianagaram",
+    "desc": "Explore selected dental treatment examples at Apple Dental Specialities in Vizianagaram and understand how individual starting points can differ.",
+    "h1": "Dental Treatment Gallery",
+    "kind": "core",
+    "intro": "These examples illustrate individual treatment journeys. What is possible for your teeth depends on your starting point, gum health, bite and preferences.",
+    "subheading": "How to use these examples",
+    "body": "If a picture helps explain your goal, mention the feature you are interested in at your visit. The dentist can discuss which options might be appropriate for you.",
+    "faq": [
+      {
+        "q": "Will my result look exactly like a photograph?",
+        "a": "Each person’s teeth and treatment plan are different. A photograph cannot predict a personal result."
+      },
+      {
+        "q": "Can I discuss one feature of my smile?",
+        "a": "Yes. Point out the edge, colour, space or shape you would like to discuss."
+      }
+    ],
+    "related": {
+      "/Smile-Makeover-Treatment-In-Vizianagaram": "Smile Makeover",
+      "/Dental-Veneers-Treatment-In-Vizianagaram": "Dental Veneers"
+    }
+  },
+  "/service": {
+    "id": "S34",
+    "title": "Dental Treatments in Vizianagaram | Apple Dental",
+    "desc": "Explore root canals, implants, gum care, clear aligners and children’s dentistry at Apple Dental Specialities in Vizianagaram.",
+    "h1": "Dental Treatments in Vizianagaram",
+    "kind": "core",
+    "intro": "Choose a treatment to read about the problem it can address, what the first assessment involves and questions to ask before deciding.",
+    "subheading": "Start with your main concern",
+    "body": "For a painful tooth, begin with an examination. For a gap, compare a bridge and an implant. If your gums bleed, read about gum assessment and cleaning before exploring surgical options.",
+    "faq": [
+      {
+        "q": "What if I do not know which treatment to select?",
+        "a": "Start with a dental check-up and describe the symptom. You do not need to diagnose it first."
+      },
+      {
+        "q": "Can I compare ways to replace a missing tooth?",
+        "a": "Yes. The implant and bridge pages explain how each option is supported and what the dentist checks."
+      }
+    ],
+    "related": {
+      "/Rootcanal-Treatment-In-Vizianagaram": "Root Canal Treatment",
+      "/Dental-Implants-Treatment-In-Vizianagaram": "Dental Implants",
+      "/fullblog?id=bitter-taste-in-mouth-causes-treatment": "Why Does Food Suddenly Taste Bitter?",
+      "/fullblog?id=small-tooth-problems-warning-signs": "Small Tooth Changes Worth Checking"
+    }
+  },
+  "/fullblog?id=84": {
+    "id": "B35",
+    "title": "Planning Dental Implant Visits When Travelling | Apple Dental",
+    "desc": "Implants can involve assessment, surgery, healing checks and a final restoration. Discuss travel dates before agreeing to the sequence.",
+    "h1": "Planning Dental Implant Visits When Travelling",
+    "kind": "article",
+    "intro": "Implants can involve assessment, surgery, healing checks and a final restoration. Discuss travel dates before agreeing to the sequence.",
+    "record_key": "84",
+    "datePublished": "2026-03-03",
+    "category": "Dental implants",
+    "paragraphs": [
+      "Which visits require you to be present? Ask what might change the travel plan if healing takes longer and how the two teams can share your records."
+    ],
+    "te": {
+      "h": "ప్రయాణం చేసేవారికి దంత ఇంప్లాంట్ చికిత్స ప్రణాళిక",
+      "q": "ఒక్క ప్రయాణంలోనే చికిత్స పూర్తవుతుందా?",
+      "a": "అలా అనుకోకండి. గాయం మానుతోందో ఎవరు చూస్తారు, ఏ రికార్డులు కావాలి, తిరిగి వెళ్లాక తదుపరి పరీక్షలు ఎలా చేయించుకోవాలి అని అడగండి.",
+      "intro": "ప్రయాణానికి ముందు ఇంప్లాంట్ చికిత్స దశలు, మళ్లీ ఎప్పుడు రావాలి, తిరిగి వెళ్లిన తర్వాత ఎవరిని సంప్రదించాలి అనే విషయాలు అడగండి.",
+      "paragraphs": [
+        "ఏ సందర్శనలకు మీరు తప్పకుండా రావాలి? గాయం మానడానికి సమయం పడితే ప్రయాణంలో ఏ మార్పులు అవసరం అవుతాయి, వైద్య బృందాలు రికార్డులు ఎలా పంచుకోవాలి అని అడగండి."
+      ]
+    },
+    "cover_file": "69d8ba8a63e26_1775811210.png",
+    "cover_alt": "A man giving a thumbs-up beside a dental travel message",
+    "source": "https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/",
+    "faq": [
+      {
+        "q": "Can I complete everything during one trip?",
+        "a": "That cannot be assumed. Ask who will review healing, what records you need and how follow-up will work after returning home."
+      }
+    ],
+    "related": {
+      "/Dental-Implants-Treatment-In-Vizianagaram": "Dental Implants",
+      "/fullblog?id=dental-implant-cost-in-india": "What Does a Dental Implant Plan Include?"
+    }
+  },
+  "/fullblog?id=85": {
+    "id": "B36",
+    "title": "Toothpicks and Safer Ways to Clean Between Teeth | Apple Dental",
+    "desc": "Sharp objects can injure gums when used to remove trapped food. Floss or a correctly sized interdental brush may be more suitable.",
+    "h1": "Toothpicks and Safer Ways to Clean Between Teeth",
+    "kind": "article",
+    "intro": "Sharp objects can injure gums when used to remove trapped food. Floss or a correctly sized interdental brush may be more suitable.",
+    "record_key": "85",
+    "datePublished": "2026-03-03",
+    "category": "Teeth cleaning",
+    "paragraphs": [
+      "Floss slides between close contacts. An interdental brush may fit a larger space. Ask for a demonstration before trying to reach a difficult area."
+    ],
+    "te": {
+      "h": "టూత్‌పిక్‌కు బదులు పళ్ల మధ్య ఎలా శుభ్రం చేయాలి?",
+      "q": "ఒకే చోట ఆహారం పదే పదే ఎందుకు ఇరుక్కుంటుంది?",
+      "a": "పళ్లు తాకే చోట, ఫిల్లింగ్‌లో లేదా చిగురు ఆకారంలో మార్పు ఉండవచ్చు. ఆ భాగాన్ని దంత వైద్యుడు పరిశీలించగలరు.",
+      "intro": "పళ్ల మధ్య ఆహారం ఇరుక్కుంటే పిన్నులు వాడకండి. ఒకే చోట తరచూ ఇరుక్కుంటే దంత వైద్యుడికి చూపించండి.",
+      "paragraphs": [
+        "దగ్గరగా ఉన్న పళ్ల మధ్య ఫ్లాస్, పెద్ద ఖాళీలో ఇంటర్‌డెంటల్ బ్రష్ ఉపయోగపడవచ్చు. శుభ్రం చేయడం కష్టంగా ఉన్న చోట ఎలా వాడాలో చూపించమని అడగండి."
+      ]
+    },
+    "cover_file": "69d8ba7a02748_1775811194.png",
+    "cover_alt": "Comparison of a toothpick and interdental cleaning tools near the gum line",
+    "source": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+    "faq": [
+      {
+        "q": "Why does food keep catching in one place?",
+        "a": "A contact between teeth, a filling or the gum contour may have changed. A dentist can check that specific space."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=food-stuck-between-teeth-interdental-brush": "Food Stuck Between Teeth and Interdental Brushes"
+    }
+  },
+  "/fullblog?id=86": {
+    "id": "B37",
+    "title": "Professional Teeth Whitening and Sensitivity | Apple Dental",
+    "desc": "Whitening can cause temporary sensitivity. A dental check helps identify existing sensitivity, gum irritation and restorations before treatment.",
+    "h1": "Professional Teeth Whitening and Sensitivity",
+    "kind": "article",
+    "intro": "Whitening can cause temporary sensitivity. A dental check helps identify existing sensitivity, gum irritation and restorations before treatment.",
+    "record_key": "86",
+    "datePublished": "2026-03-03",
+    "category": "Teeth Whitening",
+    "paragraphs": [
+      "Whitening affects natural teeth differently from fillings, crowns and veneers. Ask whether existing restorations will still match after treatment."
+    ],
+    "te": {
+      "h": "పళ్ల వైటెనింగ్, సెన్సిటివిటీ",
+      "q": "చల్లని పానీయాలు తాగితే ముందే పళ్లు జివ్వుమంటుంటే?",
+      "a": "వైటెనింగ్‌కు ముందే వైద్యుడికి చెప్పండి. ఏ పద్ధతి ఎంచుకోవాలో నిర్ణయించే ముందు సెన్సిటివిటీకి కారణం తెలుసుకోవాలి.",
+      "intro": "పళ్లు తెల్లబడే చికిత్స తర్వాత కొంతకాలం సున్నితత్వం ఉండవచ్చు. ముందే చల్లని నీటికి నొప్పి ఉంటే వైద్యుడికి చెప్పండి.",
+      "paragraphs": [
+        "సహజ పళ్లలా ఫిల్లింగ్స్, క్రౌన్లు, వెనియర్ల రంగు మారకపోవచ్చు. చికిత్స తర్వాత వాటి రంగు సరిపోతుందో అడగండి."
+      ],
+      "extra": [
+        {
+          "q": "పళ్ల రంగు మార్పు అలాగే ఉంటుందా?",
+          "a": "కాలక్రమంలో ప్రభావం తగ్గవచ్చు. ఇప్పటికే ఉన్న మచ్చలు, టీ లేదా కాఫీ తాగే అలవాటు ఫలితంపై ఎలా ప్రభావం చూపవచ్చో అడగండి."
+        }
+      ]
+    },
+    "cover_file": "69d8ba61d0aae_1775811169.png",
+    "cover_alt": "Illustrations comparing home whitening and professional whitening",
+    "source": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/",
+    "faq": [
+      {
+        "q": "What if I already react to cold drinks?",
+        "a": "Tell the dentist before whitening. The source of sensitivity should be assessed before choosing a product or technique."
+      },
+      {
+        "q": "Will the colour change last?",
+        "a": "The effect can fade. Ask how existing stains and habits such as drinking tea or coffee might affect the result."
+      }
+    ],
+    "related": {
+      "/Teeth-Whitening-Treatment-In-Vizianagaram": "Teeth Whitening",
+      "/fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference": "Teeth Cleaning vs Whitening"
+    }
+  },
+  "/fullblog?id=87": {
+    "id": "B38",
+    "title": "What Can Change After Losing a Tooth? | Apple Dental",
+    "desc": "After tooth loss, chewing and the way teeth meet can change. The location of the gap and the condition of nearby teeth both matter.",
+    "h1": "What Can Change After Losing a Tooth?",
+    "kind": "article",
+    "intro": "After tooth loss, chewing and the way teeth meet can change. The location of the gap and the condition of nearby teeth both matter.",
+    "record_key": "87",
+    "datePublished": "2026-03-10",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "Nearby teeth may lean into the space. If food catches there or you start chewing on the other side, mention it at your visit."
+    ],
+    "te": {
+      "h": "పన్ను పోయిన తర్వాత ఏ మార్పులు రావచ్చు?",
+      "q": "ప్రతి ఖాళీలో వెంటనే కృత్రిమ పన్ను పెట్టాలా?",
+      "a": "సరైన సమయం ఒక్కొక్కరికి వేరుగా ఉంటుంది. గాయం మానడం, కాటులో మార్పులు, వేచి ఉంటే గమనించాల్సిన విషయాల గురించి అడగండి.",
+      "intro": "పన్ను పోయిన తర్వాత నమిలే విధానం మారవచ్చు. ఖాళీని ఎప్పుడు భర్తీ చేయాలో పరీక్ష తర్వాత నిర్ణయించుకోవచ్చు.",
+      "paragraphs": [
+        "పక్కనున్న పళ్లు ఖాళీ వైపు వంగవచ్చు. అక్కడ ఆహారం ఇరుక్కున్నా, మరోవైపు నమలడం మొదలుపెట్టినా వైద్యుడికి చెప్పండి."
+      ]
+    },
+    "cover_file": "69d8ba0a69448_1775811082.png",
+    "cover_alt": "Diagram of neighbouring teeth moving towards a gap",
+    "source": "https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/",
+    "faq": [
+      {
+        "q": "Does every gap need immediate replacement?",
+        "a": "The appropriate timing varies. Ask about healing, bite changes and what to monitor if you wait."
+      }
+    ],
+    "related": {
+      "/Dental-Crown-Bridge-Treatment-In-Vizianagaram": "Dental Crowns and Bridges",
+      "/fullblog?id=66": "Missing Teeth: Implant, Bridge or Denture?"
+    }
+  },
+  "/fullblog?id=Black-Gum-Treatment": {
+    "id": "B39",
+    "title": "Dark Gums: Natural Colour or a New Change? | Apple Dental",
+    "desc": "Gum colour varies naturally. A new patch, a change in shape or a sore area deserves assessment before any cosmetic discussion.",
+    "h1": "Dark Gums: Natural Colour or a New Change?",
+    "kind": "article",
+    "intro": "Gum colour varies naturally. A new patch, a change in shape or a sore area deserves assessment before any cosmetic discussion.",
+    "record_key": "Black-Gum-Treatment",
+    "datePublished": "2026-03-17",
+    "category": "Gum Depigmentation",
+    "paragraphs": [
+      "One of the most common reasons for dark gums is natural pigmentation. Just like skin color varies from person to person, gum color can also vary."
+    ],
+    "te": {
+      "h": "చిగుళ్ల ముదురు రంగు సహజమైనదా, కొత్తగా వచ్చిన మార్పా?",
+      "q": "ముదురు రంగు ఎప్పుడూ చిగుళ్ల వ్యాధికి సంకేతమేనా?",
+      "a": "లేదు. రంగుతో మాత్రమే వ్యాధిని నిర్ధారించలేం. మార్పు ఎప్పుడు గమనించారు, రక్తం వస్తోందా, నొప్పి ఉందా అని వైద్యుడికి చెప్పండి.",
+      "intro": "చిగుళ్ల రంగు సహజంగానే వేర్వేరుగా ఉంటుంది. కొత్త మచ్చ లేదా రంగులో మార్పు కనిపిస్తే పరీక్ష చేయించుకోండి.",
+      "paragraphs": [
+        "చర్మం రంగులాగే చిగుళ్ల సహజ రంగు కూడా ఒక్కొక్కరికి వేరుగా ఉండవచ్చు."
+      ]
+    },
+    "cover_file": "69e0cca473517_1776340132.png",
+    "cover_alt": "Close-up showing differences in gum pigmentation",
+    "source": "https://www.nhs.uk/conditions/mouth-cancer/symptoms/",
+    "faq": [
+      {
+        "q": "Is darker colour always gum disease?",
+        "a": "No. Colour alone cannot diagnose disease. Tell the dentist when you noticed the change and whether it bleeds or hurts."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=mouth-ulcer-that-wont-heal-warning-signs-causes-treatment-vizianagaram": "A Mouth Ulcer That Does Not Heal"
+    }
+  },
+  "/fullblog?id=Invisalign-Aligners-Permanently-Straighten-Your-Teeth": {
+    "id": "B40",
+    "title": "Will Teeth Stay Straight After Clear Aligners? | Apple Dental",
+    "desc": "Teeth can move after aligner treatment. A retainer helps maintain their position once active tooth movement ends.",
+    "h1": "Will Teeth Stay Straight After Clear Aligners?",
+    "kind": "article",
+    "intro": "Teeth can move after aligner treatment. A retainer helps maintain their position once active tooth movement ends.",
+    "record_key": "Invisalign-Aligners-Permanently-Straighten-Your-Teeth",
+    "datePublished": "2026-08-25",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "Teeth can also change naturally as you age. Bite forces, normal tooth movement, changes in the surrounding tissues, and other oral-health factors can gradually influence alignment."
+    ],
+    "te": {
+      "h": "అలైనర్ల తర్వాత పళ్లు అదే అమరికలో ఉంటాయా?",
+      "q": "రిటైనర్ బాగా బిగుతుగా ఉంటే ఏం చేయాలి?",
+      "a": "చికిత్స చేసిన వైద్యుడితో సరిపోతుందో లేదో పరీక్ష చేయించుకోండి. సరిగ్గా కూర్చోని రిటైనర్‌ను బలవంతంగా పెట్టకండి.",
+      "intro": "అలైనర్ చికిత్స తర్వాత పళ్లు మళ్లీ కదలవచ్చు. రిటైనర్ సరిగా సరిపోకపోతే బలవంతంగా పెట్టుకోకుండా వైద్యుడిని సంప్రదించండి.",
+      "paragraphs": [
+        "వయస్సు, పళ్లు కలిసే తీరు, చుట్టూ ఉన్న కణజాలంలో మార్పులు పళ్ల అమరికను క్రమంగా ప్రభావితం చేయవచ్చు."
+      ]
+    },
+    "cover_file": "6aa8cb8f5e573_1789447055.png",
+    "cover_alt": "Clear aligner trays and a model showing how they fit over teeth",
+    "source": "https://aaoinfo.org/whats-trending/what-are-dental-retainers/",
+    "faq": [
+      {
+        "q": "What should I do if the retainer feels too tight?",
+        "a": "Ask the treating team to check the fit. Do not force a retainer that no longer seats correctly."
+      }
+    ],
+    "related": {
+      "/Clear-Aligners-In-Vizianagaram": "Clear Aligners",
+      "/fullblog?id=shifting-teeth-causes-warning-signs": "New Gaps and Shifting Teeth in Adults"
+    }
+  },
+  "/fullblog?id=Missing-Teeth-Treatment-in-Vizianagaram": {
+    "id": "B41",
+    "title": "A Missing Front Tooth After an Accident | Apple Dental",
+    "desc": "A recent dental injury needs urgent assessment. The first priority is the injury and whether the tooth can be saved. Replacement options come later.",
+    "h1": "A Missing Front Tooth After an Accident",
+    "kind": "article",
+    "intro": "A recent dental injury needs urgent assessment. The first priority is the injury and whether the tooth can be saved. Replacement options come later.",
+    "record_key": "Missing-Teeth-Treatment-in-Vizianagaram",
+    "datePublished": "2026-04-20",
+    "category": "Dental implants",
+    "paragraphs": [
+      "Seek urgent dental care even if you cannot find the tooth. If you have it, hold it by the crown, avoiding the root. Never put a baby tooth back in."
+    ],
+    "te": {
+      "h": "ప్రమాదంలో ముందు పన్ను ఊడిపోతే",
+      "q": "ఇంప్లాంట్ అపాయింట్‌మెంట్ వరకు వేచి ఉండాలా?",
+      "a": "వద్దు. పన్ను ఊడిపోతే వెంటనే అత్యవసర దంత చికిత్స పొందండి. వైద్యుడు గాయాన్ని, చుట్టూ ఉన్న భాగాలను పరిశీలిస్తారు.",
+      "intro": "ప్రమాదంలో పన్ను ఊడితే వెంటనే అత్యవసర దంత వైద్యం పొందండి. సాధారణ అపాయింట్‌మెంట్ కోసం వేచి ఉండకండి.",
+      "paragraphs": [
+        "పన్ను కనిపించకపోయినా వెంటనే అత్యవసర దంత చికిత్స పొందండి. పన్ను దొరికితే వేరును తాకకుండా పైభాగాన్ని పట్టుకోండి. పాలపన్నును తిరిగి పెట్టకండి."
+      ]
+    },
+    "cover_file": "69e5c0c2e8876_1776664770.png",
+    "cover_alt": "Paired photographs showing a missing front tooth and its replacement",
+    "source": "https://www.nhs.uk/conditions/knocked-out-tooth/",
+    "faq": [
+      {
+        "q": "Should I wait for a routine implant appointment?",
+        "a": "No. Contact urgent dental care immediately if a tooth has been knocked out. The dentist will assess the injury and surrounding structures."
+      }
+    ],
+    "related": {
+      "/Dental-Implants-Treatment-In-Vizianagaram": "Dental Implants",
+      "/fullblog?id=66": "Missing Teeth: Implant, Bridge or Denture?"
+    }
+  },
+  "/fullblog?id=advanced-laser-dentistry": {
+    "id": "B42",
+    "title": "Bleeding Gums: When Might a Laser Be Used? | Apple Dental",
+    "desc": "Bleeding gums need an assessment of plaque, inflammation and gum support. A laser may play a role in selected procedures.",
+    "h1": "Bleeding Gums: When Might a Laser Be Used?",
+    "kind": "article",
+    "intro": "Bleeding gums need an assessment of plaque, inflammation and gum support. A laser may play a role in selected procedures.",
+    "record_key": "advanced-laser-dentistry",
+    "datePublished": "2026-07-23",
+    "category": "Laser Dentistry",
+    "paragraphs": [
+      "Ask what the laser would do in your particular case. Daily cleaning between teeth remains important even if a procedure is recommended."
+    ],
+    "te": {
+      "h": "చిగుళ్ల నుంచి రక్తం వస్తే లేజర్ ఎప్పుడు వాడతారు?",
+      "q": "మొదటే లేజర్ చికిత్స అవసరమా?",
+      "a": "మొదట కారణం తెలుసుకోవాలి. చికిత్సకు ముందు క్లీనింగ్, రోజువారీ శుభ్రతలో మార్పులు ఉపయోగపడవచ్చు.",
+      "intro": "చిగుళ్ల నుంచి రక్తం వస్తే ముందు కారణం తెలుసుకోవాలి. అందరికీ లేజర్ చికిత్స అవసరం ఉండదు.",
+      "paragraphs": [
+        "మీ విషయంలో లేజర్ ఎలా ఉపయోగపడుతుందో అడగండి. చికిత్స సూచించినా రోజూ పళ్ల మధ్య శుభ్రం చేయడం ముఖ్యం."
+      ]
+    },
+    "cover_file": "6a61aa8569399_1784785541.png",
+    "cover_alt": "Diagram of an inflamed gum line beside an examination with a dental instrument",
+    "source": "https://www.perio.org/press-release/american-academy-of-periodontology-publishes-proceedings-from-best-evidence-consensus-meeting-on-lasers/",
+    "faq": [
+      {
+        "q": "Is laser treatment the first step for bleeding?",
+        "a": "The first step is identifying the cause. Cleaning and changes to daily oral care may be appropriate before considering a procedure."
+      }
+    ],
+    "related": {
+      "/Laser-Dentistry-Treatment-In-Vizianagaram": "Laser Dentistry",
+      "/fullblog?id=how-to-stop-bleeding-gums": "Why Do My Gums Bleed When I Brush?"
+    }
+  },
+  "/fullblog?id=bad-breath-causes-treatment-prevention-vizianagaram": {
+    "id": "B43",
+    "title": "Persistent Bad Breath After Brushing | Apple Dental",
+    "desc": "Bad breath can persist when deposits remain between teeth or on the tongue. Gum problems, dry mouth and other causes may also contribute.",
+    "h1": "Persistent Bad Breath After Brushing",
+    "kind": "article",
+    "intro": "Bad breath can persist when deposits remain between teeth or on the tongue. Gum problems, dry mouth and other causes may also contribute.",
+    "record_key": "bad-breath-causes-treatment-prevention-vizianagaram",
+    "datePublished": "2026-06-22",
+    "category": "Bad breath treatment",
+    "paragraphs": [
+      "Regular dental cleanings remove plaque and tartar buildup that harbor odor-causing bacteria."
+    ],
+    "te": {
+      "h": "బ్రష్ చేసినా నోటి దుర్వాసన తగ్గకపోతే",
+      "q": "దంత వైద్యుడు ఏం పరిశీలిస్తారు?",
+      "a": "పళ్లు, చిగుళ్లు, నోటి శుభ్రతను పరీక్షిస్తారు. స్పష్టమైన దంత సమస్య లేకపోతే ఇతర వైద్య పరీక్షలు ఉపయోగపడవచ్చు.",
+      "intro": "బ్రష్ చేసినా నోటి దుర్వాసన ఉంటే చిగుళ్లు, నాలుక, పళ్ల మధ్య భాగాలను పరీక్ష చేయించుకోండి.",
+      "paragraphs": [
+        "క్లీనింగ్‌లో దంత వైద్యుడు పళ్లపై పేరుకున్న గట్టి మురికిని తొలగిస్తారు."
+      ]
+    },
+    "cover_file": "6a38ddd53d82f_1782111701.png",
+    "cover_alt": "Illustration of breath odour and oral bacteria",
+    "source": "https://www.nhs.uk/symptoms/bad-breath/",
+    "faq": [
+      {
+        "q": "What can the dentist check?",
+        "a": "A dental examination can check teeth, gums and oral hygiene. If there is no clear dental explanation, further medical review may help."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=bitter-taste-in-mouth-causes-treatment": "Why Does Food Suddenly Taste Bitter?"
+    }
+  },
+  "/fullblog?id=bitter-taste-in-mouth-causes-treatment": {
+    "id": "B44",
+    "title": "Why Does Food Suddenly Taste Bitter? | Apple Dental",
+    "desc": "A change in taste can have dental or medical causes. The timing, recent illness and medicines can help a clinician investigate it.",
+    "h1": "Why Does Food Suddenly Taste Bitter?",
+    "kind": "article",
+    "intro": "A change in taste can have dental or medical causes. The timing, recent illness and medicines can help a clinician investigate it.",
+    "record_key": "bitter-taste-in-mouth-causes-treatment",
+    "datePublished": "2026-05-05",
+    "category": "Gum Disease",
+    "paragraphs": [
+      "Saliva plays an important role in helping your brain recognize flavors. When the mouth becomes dry, food may taste bitter, metallic, salty, or bland."
+    ],
+    "te": {
+      "h": "ఆహారం అకస్మాత్తుగా చేదుగా అనిపిస్తే?",
+      "q": "రుచి మారితే మందులు మానేయాలా?",
+      "a": "వైద్యుడు సూచించిన మందులను మీరే ఆపకండి. రుచి మారిన విషయం మందులు రాసిన వైద్యుడికి, నోటి సమస్యలు దంత వైద్యుడికి చెప్పండి.",
+      "intro": "నోటిలో చేదు రుచికి పలు కారణాలు ఉండవచ్చు. వైద్యుడి సలహా లేకుండా మందులు మానకండి.",
+      "paragraphs": [
+        "లాలాజలం (saliva) రుచిని గుర్తించడంలో ముఖ్యమైన పాత్ర పోషిస్తుంది.",
+        "నోరు ఎండిపోతే ఆహారం చేదుగా, ఉప్పగా లేదా రుచి లేకుండా అనిపించవచ్చు."
+      ]
+    },
+    "cover_file": "69fc23c7789d6_1778131911.png",
+    "cover_alt": "Person experiencing an unpleasant taste while eating",
+    "source": "https://my.clevelandclinic.org/health/symptoms/22047-dysgeusia",
+    "faq": [
+      {
+        "q": "Should I stop a medicine if food tastes different?",
+        "a": "Do not stop prescribed medicines on your own. Explain the change to your prescriber and mention any mouth symptoms to a dentist."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/fullblog?id=bad-breath-causes-treatment-prevention-vizianagaram": "Persistent Bad Breath After Brushing"
+    }
+  },
+  "/fullblog?id=cracked-tooth-causes-warning-signs-treatment": {
+    "id": "B45",
+    "title": "Cracked Tooth Symptoms and Treatment Options | Apple Dental",
+    "desc": "Pain on biting or releasing pressure can occur with a cracked tooth. The location and depth of the crack influence treatment.",
+    "h1": "Cracked Tooth Symptoms and Treatment Options",
+    "kind": "article",
+    "intro": "Pain on biting or releasing pressure can occur with a cracked tooth. The location and depth of the crack influence treatment.",
+    "record_key": "cracked-tooth-causes-warning-signs-treatment",
+    "datePublished": "2026-09-23",
+    "category": "Cracked teeth Treatment",
+    "paragraphs": [
+      "For certain minor fractures or limited damage, a dentist may use a tooth-colored restorative material to rebuild the affected area. The suitability of this approach depends on the individual tooth.",
+      "A dental crown can cover and protect a structurally compromised tooth. It can help restore the tooth's shape and function while protecting it from further stress. Crowns are commonly considered when the tooth remains suitable for restoration.",
+      "If the crack has affected the tooth's pulp, which contains nerves and blood vessels, root canal treatment may be necessary. After root canal treatment, a crown may be recommended to provide additional protection and restore function.",
+      "If a crack extends so deeply that the tooth cannot be predictably restored, extraction may be necessary. However, not every cracked tooth requires extraction. The earlier the tooth is evaluated, the more clearly a dentist can determine whether it can be preserved."
+    ],
+    "te": {
+      "h": "పంటి పగులు లక్షణాలు, చికిత్స మార్గాలు",
+      "q": "ప్రతి పగులు ఎక్స్‌రేలో కనిపిస్తుందా?",
+      "a": "లేదు. కొరికే పరీక్ష, వెలుతురులో పరిశీలన, అవసరమైన చిత్రాలతో వైద్యుడు పరీక్షించవచ్చు. ఏ పన్ను ఎప్పుడు నొప్పిగా ఉంటుందో చెప్పండి.",
+      "intro": "కొరికినప్పుడు నొప్పి వస్తే పంటిలో పగులు ఉందేమో పరీక్షించాలి. ప్రతి పగులూ ఎక్స్‌రేలో కనిపించకపోవచ్చు.",
+      "paragraphs": [
+        "చిన్న fracture లేదా పరిమితమైన damage ఉన్న కొన్ని సందర్భాల్లో tooth-colored restorative material ఉపయోగించి పంటి దెబ్బతిన్న భాగాన్ని పునరుద్ధరించవచ్చు. అయితే ఈ treatment ప్రతి cracked tooth కి సరిపోదు.",
+        "పంటి నిర్మాణం బలహీనపడినప్పుడు Dental Crown ద్వారా పంటిని పూర్తిగా cover చేసి protect చేయవచ్చు. ఇది పంటి ఆకారం మరియు function ను పునరుద్ధరించడంలో సహాయపడుతుంది. పంటిని restore చేయడం సాధ్యమైన సందర్భాల్లో crown ఒక ముఖ్యమైన treatment option కావచ్చు.",
+        "Crack పంటి లోపల ఉండే pulp, అంటే nerves మరియు blood vessels ఉన్న భాగం వరకు చేరినప్పుడు Root Canal Treatment అవసరం కావచ్చు. Root canal తర్వాత పంటికి అదనపు రక్షణ కోసం crown ను సూచించవచ్చు.",
+        "Crack చాలా లోతుగా వెళ్లి, పంటిని సురక్షితంగా restore చేయడం సాధ్యం కానప్పుడు Tooth Extraction అవసరం కావచ్చు. అయితే cracked tooth కనిపించిందంటే తప్పనిసరిగా పన్ను తీసేయాల్సిన అవసరం లేదు. త్వరగా dental evaluation చేయించుకోవడం ద్వారా పంటిని కాపాడే అవకాశాలను dentist అంచనా వేయగలరు."
+      ]
+    },
+    "cover_file": "6ab36b4dee4d3_1790143309.png",
+    "cover_alt": "Magnified illustration of a crack extending along a tooth",
+    "source": "https://www.aae.org/patients/dental-symptoms/cracked-teeth/",
+    "faq": [
+      {
+        "q": "Will every crack show on an X-ray?",
+        "a": "No. A dentist may combine a bite test, light and a close examination with imaging. Mention which tooth hurts and when."
+      }
+    ],
+    "related": {
+      "/Dental-Crown-Bridge-Treatment-In-Vizianagaram": "Dental Crowns and Bridges",
+      "/fullblog?id=why-does-my-tooth-hurt-when-i-chew": "Why Does My Tooth Hurt When I Chew?"
+    }
+  },
+  "/fullblog?id=dental-crowns-vs-veneers": {
+    "id": "B46",
+    "title": "Dental Crowns vs Veneers: What Is Different? | Apple Dental",
+    "desc": "A crown covers more of the tooth. A veneer mainly covers the front. The choice depends on strength, appearance and remaining enamel.",
+    "h1": "Dental Crowns vs Veneers: What Is Different?",
+    "kind": "article",
+    "intro": "A crown covers more of the tooth. A veneer mainly covers the front. The choice depends on strength, appearance and remaining enamel.",
+    "record_key": "dental-crowns-vs-veneers",
+    "datePublished": "2026-10-19",
+    "category": "Dental Advice",
+    "paragraphs": [],
+    "te": {
+      "h": "క్రౌన్, వెనియర్ మధ్య తేడా ఏమిటి?",
+      "q": "దేనికి పంటిని తక్కువగా అరగదీయాలి?",
+      "a": "కొన్ని సందర్భాల్లో వెనియర్‌కు తక్కువగా అరగదీయవచ్చు. ఆరోగ్యంగా ఉన్న పంటి భాగంపై ప్రతి పద్ధతి ప్రభావం గురించి అడగండి.",
+      "intro": "క్రౌన్ పంటిలో ఎక్కువ భాగాన్ని కప్పుతుంది. వెనీర్ ప్రధానంగా ముందు భాగాన్ని కప్పుతుంది. పంటి బలాన్ని బట్టి ఎంపిక మారుతుంది.",
+      "paragraphs": [],
+      "extra": [
+        {
+          "q": "క్రౌన్స్ వెనియర్స్ కంటే బలంగా ఉంటాయా?",
+          "a": "క్రౌన్స్ పంటిని పూర్తిగా కప్పి, బలహీనమైన పళ్లకు మెరుగైన రక్షణ అందించవచ్చు. సరైన ఎంపిక పంటి పరిస్థితిపై ఆధారపడి ఉంటుంది."
+        },
+        {
+          "q": "వెనియర్స్ స్థానంలో క్రౌన్స్ అమర్చవచ్చా?",
+          "a": "అవును. పంటికి ఎక్కువ రక్షణ అవసరమైతే డెంటిస్ట్ క్రౌన్‌ను సిఫార్సు చేయవచ్చు."
+        },
+        {
+          "q": "క్రౌన్స్, వెనియర్స్‌కు ప్రత్యేక సంరక్షణ అవసరమా?",
+          "a": "రోజువారీ బ్రషింగ్, ఫ్లాసింగ్, క్రమం తప్పని దంత పరీక్షలు, అధిక ఒత్తిడిని కలిగించే అలవాట్లను నివారించడం అవసరం."
+        }
+      ]
+    },
+    "cover_file": "6ad5c0224a2a5_1792393250.png",
+    "cover_alt": "A veneer covering the front of a tooth beside a crown fitted over a tooth",
+    "source": "https://www.mouthhealthy.org/all-topics-a-z/veneers",
+    "faq": [
+      {
+        "q": "Which option removes less tooth structure?",
+        "a": "A veneer may need less preparation in some cases. Ask how each option would affect the healthy parts of your tooth."
+      },
+      {
+        "q": "Are crowns stronger than veneers?",
+        "a": "Crowns provide full coverage and can offer greater protection for weakened teeth. The best option depends on the tooth's condition and biting forces."
+      },
+      {
+        "q": "Can veneers be replaced with crowns?",
+        "a": "Yes. A dentist may recommend a crown if the tooth requires more extensive coverage or structural protection."
+      },
+      {
+        "q": "Do dental crowns and veneers require special care?",
+        "a": "Both require regular brushing, flossing, professional dental check-ups, and protection against excessive biting forces."
+      }
+    ],
+    "related": {
+      "/Dental-Veneers-Treatment-In-Vizianagaram": "Dental Veneers",
+      "/fullblog?id=teeth-gap-closure-smile-makeover-success-story": "Closing a Gap Between Front Teeth"
+    }
+  },
+  "/fullblog?id=dental-implant-cost-in-india": {
+    "id": "B47",
+    "title": "What Does a Dental Implant Plan Include? | Apple Dental",
+    "desc": "An implant plan can include imaging, placement, a connector, a replacement tooth and review visits. The sequence depends on your assessment.",
+    "h1": "What Does a Dental Implant Plan Include?",
+    "kind": "article",
+    "intro": "An implant plan can include imaging, placement, a connector, a replacement tooth and review visits. The sequence depends on your assessment.",
+    "record_key": "dental-implant-cost-in-india",
+    "datePublished": "2026-08-17",
+    "category": "Dental implants",
+    "paragraphs": [
+      "The implant fixture is placed into the jawbone and functions as an artificial tooth root.",
+      "The abutment connects the implant fixture to the final dental crown.",
+      "The crown is the visible replacement tooth. It is designed according to the position of the tooth, functional requirements, available space, and aesthetic considerations."
+    ],
+    "te": {
+      "h": "దంత ఇంప్లాంట్ ప్రణాళికలో ఏముంటుంది?",
+      "q": "బయటకు కనిపించే పన్నే ఇంప్లాంటా?",
+      "a": "కాదు. దవడలో ఇంప్లాంట్ ఆధారంగా ఉంటుంది. దానికి అమర్చే వేరే భాగంతో ఆహారాన్ని నములుతారు.",
+      "intro": "ఇంప్లాంట్ దవడలో ఆధారంగా ఉంటుంది. పైన అమర్చే కృత్రిమ పన్ను వేరుగా ఉంటుంది. చికిత్స దశల గురించి ముందే తెలుసుకోండి.",
+      "paragraphs": [
+        "ఇంప్లాంట్ ఫిక్చర్ దవడ ఎముకలో పంటి వేరుకు ప్రత్యామ్నాయంగా పనిచేస్తుంది.",
+        "అబట్‌మెంట్ ఇంప్లాంట్‌ను క్రౌన్‌తో కలుపుతుంది.",
+        "క్రౌన్ బయటికి కనిపించే పంటి భాగం. అందుబాటులో ఉన్న స్థలాన్ని, నమలడానికి అవసరమైన ఆకారాన్ని బట్టి దాన్ని రూపొందిస్తారు."
+      ]
+    },
+    "cover_file": "6a830695c0a17_1786971797.png",
+    "cover_alt": "Dentist explaining an implant model during a consultation",
+    "source": "https://www.perio.org/for-patients/periodontal-treatments-and-procedures/dental-implant-procedures/",
+    "faq": [
+      {
+        "q": "Is the implant itself the visible tooth?",
+        "a": "No. The implant provides support in the jaw. A separate restoration forms the visible chewing surface."
+      }
+    ],
+    "related": {
+      "/Dental-Implants-Treatment-In-Vizianagaram": "Dental Implants",
+      "/fullblog?id=84": "Planning Dental Implant Visits When Travelling"
+    }
+  },
+  "/fullblog?id=fluorosis-stain-removal": {
+    "id": "B48",
+    "title": "White or Brown Marks on Teeth and Fluorosis | Apple Dental",
+    "desc": "Dental fluorosis can affect enamel while teeth are developing. Other conditions can also leave marks, so the cause should be checked first.",
+    "h1": "White or Brown Marks on Teeth and Fluorosis",
+    "kind": "article",
+    "intro": "Dental fluorosis can affect enamel while teeth are developing. Other conditions can also leave marks, so the cause should be checked first.",
+    "record_key": "fluorosis-stain-removal",
+    "datePublished": "2026-07-27",
+    "category": "Teeth cleaning",
+    "paragraphs": [
+      "Fluorosis can develop when a child takes in excess fluoride while permanent teeth are forming. Tell the dentist when you first noticed the marks."
+    ],
+    "te": {
+      "h": "పళ్లపై తెలుపు లేదా గోధుమ రంగు మచ్చలు, ఫ్లోరోసిస్",
+      "q": "వైటెనింగ్‌తో ప్రతి మచ్చ పోతుందా?",
+      "a": "ఫలితం మచ్చ రకం, లోతుపై ఆధారపడి ఉంటుంది. పంటి పైపొరను పరీక్షించిన తర్వాత వైద్యుడు పద్ధతులను పోల్చి చెప్పగలరు.",
+      "intro": "పళ్లపై తెలుపు లేదా గోధుమ రంగు మచ్చలన్నీ ఫ్లోరోసిస్ వల్లనే రావు. కారణం తెలుసుకున్న తర్వాత చికిత్సను ఎంచుకోండి.",
+      "paragraphs": [
+        "శాశ్వత పళ్లు తయారయ్యే సమయంలో శరీరంలోకి ఎక్కువ ఫ్లోరైడ్ వెళ్తే ఫ్లోరోసిస్ రావచ్చు. మచ్చలు ఎప్పుడు గమనించారో వైద్యుడికి చెప్పండి."
+      ]
+    },
+    "cover_file": "6a66e51725098_1785128215.png",
+    "cover_alt": "Examples of enamel markings alongside a dental examination",
+    "source": "https://www.cdc.gov/oral-health/about/about-dental-fluorosis.html",
+    "faq": [
+      {
+        "q": "Will whitening remove every patch?",
+        "a": "The response depends on the type and depth of the mark. A dentist can compare options after examining the enamel."
+      }
+    ],
+    "related": {
+      "/Teeth-Whitening-Treatment-In-Vizianagaram": "Teeth Whitening",
+      "/fullblog?id=86": "Professional Teeth Whitening and Sensitivity"
+    }
+  },
+  "/fullblog?id=food-stuck-between-teeth-interdental-brush": {
+    "id": "B49",
+    "title": "Food Stuck Between Teeth and Interdental Brushes | Apple Dental",
+    "desc": "A correctly sized interdental brush can help clean a gap. Food repeatedly catching in one spot may indicate a contact or gum problem.",
+    "h1": "Food Stuck Between Teeth and Interdental Brushes",
+    "kind": "article",
+    "intro": "A correctly sized interdental brush can help clean a gap. Food repeatedly catching in one spot may indicate a contact or gum problem.",
+    "record_key": "food-stuck-between-teeth-interdental-brush",
+    "datePublished": "2026-09-07",
+    "category": "Teeth cleaning",
+    "paragraphs": [
+      "An interdental brush has small bristles designed to clean between teeth and around areas that a conventional toothbrush may miss. When the brush fits correctly, its bristles can help remove food particles and dental plaque from the sides of the teeth.",
+      "However, interdental brushes are not one-size-fits-all. They come in different sizes, and the correct size should pass through the space comfortably without force. Very tight spaces may require dental floss or another appropriate cleaning method."
+    ],
+    "te": {
+      "h": "పళ్ల మధ్య ఆహారం ఇరుక్కోవడం, ఇంటర్‌డెంటల్ బ్రష్‌లు",
+      "q": "ఇరుకైన ఖాళీలోకి బ్రష్‌ను బలంగా నెట్టాలా?",
+      "a": "వద్దు. సరైన పరిమాణం గురించి అడగండి. బ్రష్ సులభంగా వెళ్లని చోట ఫ్లాస్ అనుకూలంగా ఉండవచ్చు.",
+      "intro": "పళ్ల మధ్య బ్రష్ సులభంగా వెళ్లకపోతే బలవంతంగా వాడకండి. సరైన సైజు గురించి వైద్యుడిని అడగండి.",
+      "paragraphs": [
+        "సరైన పరిమాణంలోని ఇంటర్‌డెంటల్ బ్రష్ ఉపయోగించినప్పుడు, దాని చిన్న బ్రిసిల్స్ పళ్ల పక్క భాగాల్లో పేరుకుపోయిన ఆహార కణాలు మరియు డెంటల్ ప్లాక్‌ను తొలగించడంలో సహాయపడతాయి.",
+        "అయితే, ఇంటర్‌డెంటల్ బ్రష్‌లు అందరికీ ఒకే పరిమాణంలో ఉండవు. వివిధ పరిమాణాల్లో లభిస్తాయి. సరైన పరిమాణం పళ్ల మధ్య ఖాళీలో ఎలాంటి బలవంతం లేకుండా సౌకర్యంగా వెళ్లాలి. చాలా బిగుతుగా ఉన్న పళ్ల మధ్య ఖాళీలకు డెంటల్ ఫ్లాస్ లేదా ఇతర అనుకూలమైన శుభ్రపరిచే పద్ధతి అవసరం కావచ్చు."
+      ]
+    },
+    "cover_file": "6aa8d2551085b_1789448789.png",
+    "cover_alt": "An interdental brush positioned between the front teeth",
+    "source": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+    "faq": [
+      {
+        "q": "Should I push a brush through a tight gap?",
+        "a": "No. Ask which size is suitable. Floss may be more appropriate where a brush will not pass comfortably."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=85": "Toothpicks and Safer Ways to Clean Between Teeth"
+    }
+  },
+  "/fullblog?id=how-to-stop-bleeding-gums": {
+    "id": "B50",
+    "title": "Why Do My Gums Bleed When I Brush? | Apple Dental",
+    "desc": "Bleeding during brushing can signal inflamed gums. A dentist can check for plaque, deposits below the gum line and changes in gum support.",
+    "h1": "Why Do My Gums Bleed When I Brush?",
+    "kind": "article",
+    "intro": "Bleeding during brushing can signal inflamed gums. A dentist can check for plaque, deposits below the gum line and changes in gum support.",
+    "record_key": "how-to-stop-bleeding-gums",
+    "datePublished": "2026-05-11",
+    "category": "Bleeding Gums Treatment",
+    "paragraphs": [
+      "Use a soft-bristled toothbrush and brush gently.",
+      "Floss daily to clean between teeth.",
+      "Visit your dentist regularly for professional cleaning and early detection."
+    ],
+    "te": {
+      "h": "బ్రష్ చేసినప్పుడు చిగుళ్ల నుంచి రక్తం ఎందుకు వస్తుంది?",
+      "q": "రక్తం వచ్చే చోట బ్రష్ చేయడం ఆపాలా?",
+      "a": "మృదువుగా శుభ్రం చేయడం కొనసాగించి దంత పరీక్ష చేయించుకోండి. ఆ భాగాన్ని ఎలా శుభ్రం చేయాలో చూపించమని అడగండి.",
+      "intro": "బ్రష్ చేసేటప్పుడు రక్తం వస్తే మృదువుగా శుభ్రం చేస్తూ దంత వైద్యుడిని సంప్రదించండి.",
+      "paragraphs": [
+        "మృదువైన బ్రష్‌తో సున్నితంగా తోమండి. రోజూ పళ్ల మధ్య ఫ్లాస్ చేయండి. క్రమం తప్పకుండా దంత పరీక్షలు చేయించుకోండి."
+      ]
+    },
+    "cover_file": "6a01a4853d883_1778492549.png",
+    "cover_alt": "Person brushing at a sink beside a picture of bleeding gums",
+    "source": "https://www.nhs.uk/conditions/gum-disease/",
+    "faq": [
+      {
+        "q": "Should I avoid brushing where I see blood?",
+        "a": "Continue gentle cleaning and arrange a dental check. Ask the dentist to demonstrate a suitable technique for the area."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=73": "Early Signs of Gum Disease"
+    }
+  },
+  "/fullblog?id=impacted-wisdom-tooth": {
+    "id": "B51",
+    "title": "Upper Wisdom Tooth Removal and Eye Concerns | Apple Dental",
+    "desc": "Questions about the eye and sinus are common before upper tooth removal. The dentist can explain what an examination and X-ray show about the roots.",
+    "h1": "Upper Wisdom Tooth Removal and Eye Concerns",
+    "kind": "article",
+    "intro": "Questions about the eye and sinus are common before upper tooth removal. The dentist can explain what an examination and X-ray show about the roots.",
+    "record_key": "impacted-wisdom-tooth",
+    "datePublished": "2026-08-03",
+    "category": "Wisdom teeth Removal",
+    "paragraphs": [
+      "The assessment considers the position of the wisdom tooth and the surrounding bone. Tell your dentist about any current sinus or eye symptoms."
+    ],
+    "te": {
+      "h": "పై జ్ఞానదంతం తొలగింపు, కంటికి సంబంధించిన సందేహాలు",
+      "q": "పై పన్ను తొలగించే ముందు ఏం అడగాలి?",
+      "a": "పంటి వేళ్లు, దగ్గరలోని సైనస్, మీకు ఉండే ప్రమాదాల గురించి అడగండి. చూపులో కొత్త మార్పులు లేదా కంటి దగ్గర వాపు ఉంటే అత్యవసర వైద్య సహాయం పొందండి.",
+      "intro": "పై పన్ను తీసే ముందు పంటి వేర్లు, సైనస్ గురించి అడగండి. చూపులో కొత్త మార్పు లేదా కంటి దగ్గర వాపు ఉంటే వెంటనే వైద్య సహాయం పొందండి.",
+      "paragraphs": [
+        "జ్ఞానదంతం స్థానం, చుట్టూ ఉన్న ఎముకను పరిశీలిస్తారు. ప్రస్తుతం సైనస్ లేదా కంటి సమస్యలు ఉంటే చెప్పండి."
+      ]
+    },
+    "cover_file": "6a7027f9f147d_1785735161.png",
+    "cover_alt": "Illustrations of an upper back tooth, the jaw and a dental examination",
+    "source": "https://www.nhs.uk/tests-and-treatments/wisdom-tooth-removal/",
+    "faq": [
+      {
+        "q": "What should I ask before upper tooth removal?",
+        "a": "Ask about the position of the roots, the nearby sinus and your individual risks. New vision changes or swelling near an eye need urgent medical assessment."
+      }
+    ],
+    "related": {
+      "/Tooth-Extraction-Treatment-In-Vizianagaram": "Tooth Extraction",
+      "/fullblog?id=79": "Wisdom Tooth Pain and When to Seek Care"
+    }
+  },
+  "/fullblog?id=loose-front-teeth-gum-disease-treatment": {
+    "id": "B52",
+    "title": "A Loose Front Tooth in an Adult | Apple Dental",
+    "desc": "Movement of an adult front tooth needs prompt assessment. A dentist checks for recent injury, infection, changes in the bite and gum support.",
+    "h1": "A Loose Front Tooth in an Adult",
+    "kind": "article",
+    "intro": "Movement of an adult front tooth needs prompt assessment. A dentist checks for recent injury, infection, changes in the bite and gum support.",
+    "record_key": "loose-front-teeth-gum-disease-treatment",
+    "datePublished": "2026-07-06",
+    "category": "Laser Dentistry",
+    "paragraphs": [
+      "Tell the dentist whether movement started suddenly or gradually. Mention a recent knock or a change in the way your front teeth meet."
+    ],
+    "te": {
+      "h": "పెద్దవారిలో ముందు పన్ను కదిలితే",
+      "q": "కదులుతున్న ముందు పన్నును కాపాడగలమా?",
+      "a": "కొన్నిసార్లు సాధ్యమే. కారణం, మిగిలిన ఆధారం ముఖ్యం. వెంటనే దంత వైద్యుడిని సంప్రదించండి. పన్నును పదే పదే కదిపి చూడకండి.",
+      "intro": "పెద్దవారిలో ముందు పన్ను కదులుతుంటే వెంటనే దంత వైద్యుడికి చూపించండి. పదే పదే చేతితో కదపకండి.",
+      "paragraphs": [
+        "పన్ను హఠాత్తుగా కదిలిందా, క్రమంగా కదిలిందా అని చెప్పండి. ఇటీవల దెబ్బ తగిలినా, ముందు పళ్లు కలిసే తీరులో మార్పు వచ్చినా తెలపండి."
+      ]
+    },
+    "cover_file": "6a4b377e1a80c_1783314302.png",
+    "cover_alt": "A front tooth diagram alongside two views of the gum line",
+    "source": "https://www.nhs.uk/conditions/gum-disease/",
+    "faq": [
+      {
+        "q": "Can a loose front tooth be kept?",
+        "a": "Sometimes. The cause and remaining support matter. Seek urgent dental care and avoid repeatedly testing the movement."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=loose-tooth-sign-of-advanced-gum-disease": "Loose Teeth and Advanced Gum Disease"
+    }
+  },
+  "/fullblog?id=loose-tooth-sign-of-advanced-gum-disease": {
+    "id": "B53",
+    "title": "Loose Teeth and Advanced Gum Disease | Apple Dental",
+    "desc": "Advanced gum disease can affect the tissue and bone supporting teeth. An adult tooth that starts moving needs urgent dental assessment.",
+    "h1": "Loose Teeth and Advanced Gum Disease",
+    "kind": "article",
+    "intro": "Advanced gum disease can affect the tissue and bone supporting teeth. An adult tooth that starts moving needs urgent dental assessment.",
+    "record_key": "loose-tooth-sign-of-advanced-gum-disease",
+    "datePublished": "2026-06-08",
+    "category": "Gum Disease",
+    "paragraphs": [
+      "A loose tooth may be bonded to neighboring teeth to provide additional support while healing takes place."
+    ],
+    "te": {
+      "h": "పళ్లు కదలడం, ముదిరిన చిగుళ్ల వ్యాధి",
+      "q": "పళ్లకు ఉన్న ఆధారాన్ని ఎలా పరీక్షిస్తారు?",
+      "a": "వైద్యుడు చిగురు జేబుల లోతు కొలిచి, పంటి కదలికను పరీక్షించి, ఎక్స్‌రేలు పరిశీలించవచ్చు. వాటిని బట్టి చికిత్స, తదుపరి పరీక్షలు సూచిస్తారు.",
+      "intro": "చిగుళ్ల వ్యాధి పళ్లకు ఆధారమైన ఎముకను ప్రభావితం చేయవచ్చు. పన్ను కదిలితే త్వరగా పరీక్ష చేయించుకోండి.",
+      "paragraphs": [
+        "కొన్ని సందర్భాల్లో కదిలే పన్నుకు అదనపు ఆధారం ఇవ్వడానికి పక్క పళ్లతో కలిపి తాత్కాలికంగా స్థిరపరచవచ్చు."
+      ]
+    },
+    "cover_file": "6a265e4b18774_1780899403.png",
+    "cover_alt": "Close-up illustration of a displaced front tooth with receding gums",
+    "source": "https://www.nhs.uk/conditions/gum-disease/",
+    "faq": [
+      {
+        "q": "How does the dentist check the support?",
+        "a": "The dentist may measure gum pockets, test movement and review X-rays. The findings guide treatment and review."
+      }
+    ],
+    "related": {
+      "/Gum-Surgery-Treatment-In-Vizianagaram": "Gum Surgery",
+      "/fullblog?id=why-teeth-shift-gum-disease-and-bone-loss": "Gum Support, Bone Loss and Tooth Movement"
+    }
+  },
+  "/fullblog?id=morning-jaw-pain-caused-by-teeth-grinding": {
+    "id": "B54",
+    "title": "Morning Jaw Pain and Teeth Grinding | Apple Dental",
+    "desc": "Clenching or grinding can contribute to morning jaw soreness. A dental assessment also considers joint symptoms, tooth wear and sleep history.",
+    "h1": "Morning Jaw Pain and Teeth Grinding",
+    "kind": "article",
+    "intro": "Clenching or grinding can contribute to morning jaw soreness. A dental assessment also considers joint symptoms, tooth wear and sleep history.",
+    "record_key": "morning-jaw-pain-caused-by-teeth-grinding",
+    "datePublished": "2026-05-21",
+    "category": "Bruxism Treatment",
+    "paragraphs": [
+      "Clenching or grinding is also called bruxism. It can happen during sleep without the person noticing. Tell your dentist if anyone has heard grinding at night."
+    ],
+    "te": {
+      "h": "ఉదయం దవడ నొప్పి, పళ్లు కొరకడం",
+      "q": "ఉదయం నొప్పి ఉంటే పళ్లు కొరుకుతున్నానని అర్థమా?",
+      "a": "కాదు. నొప్పి వచ్చే సమయం, తలనొప్పి, దవడలో శబ్దం, నోరు తెరవడంలో ఇబ్బంది గురించి చెప్పండి. కారణాన్ని గుర్తించడానికి ఇవి సహాయపడతాయి.",
+      "intro": "ఉదయం దవడ నొప్పికి పళ్లు బిగించడం ఒక కారణం కావచ్చు. నొప్పి ఎప్పుడు వస్తుందో వైద్యుడికి చెప్పండి.",
+      "paragraphs": [
+        "పళ్లు బిగించడం లేదా కొరకడాన్ని బ్రక్సిజం అంటారు. నిద్రలో తెలియకుండానే జరగవచ్చు. రాత్రి పళ్లు కొరికే శబ్దం ఎవరైనా విన్నారంటే చెప్పండి."
+      ]
+    },
+    "cover_file": "6a0e96ad2c9a4_1779340973.png",
+    "cover_alt": "Person holding the side of the jaw after waking",
+    "source": "https://www.nidcr.nih.gov/health-info/bruxism/ask-expert-bruxism-tooth-grinding",
+    "faq": [
+      {
+        "q": "Does morning pain prove that I grind my teeth?",
+        "a": "No. Describe the timing, headaches, clicking and any difficulty opening. These details help distinguish possible causes."
+      }
+    ],
+    "related": {
+      "/Contact": "Contact Apple Dental Specialities",
+      "/fullblog?id=68": "Jaw Locking and Difficulty Opening the Mouth"
+    }
+  },
+  "/fullblog?id=mouth-breathing-face-teeth": {
+    "id": "B55",
+    "title": "Mouth Breathing in Children and Dental Health | Apple Dental",
+    "desc": "Persistent mouth breathing can be associated with nasal blockage or other airway concerns. A child may need both medical and dental assessment.",
+    "h1": "Mouth Breathing in Children and Dental Health",
+    "kind": "article",
+    "intro": "Persistent mouth breathing can be associated with nasal blockage or other airway concerns. A child may need both medical and dental assessment.",
+    "record_key": "mouth-breathing-face-teeth",
+    "datePublished": "2026-07-13",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "Note when your child breathes through the mouth, whether they wake with a dry mouth and whether you hear snoring."
+    ],
+    "te": {
+      "h": "పిల్లల్లో నోటితో శ్వాస తీసుకోవడం, దంత ఆరోగ్యం",
+      "q": "దంత పరీక్షలో అన్ని కారణాలు తెలుస్తాయా?",
+      "a": "లేదు. నోరు పొడిబారడం, పళ్ల అమరికను దంత వైద్యుడు చూడగలరు. ముక్కు తరచూ మూసుకుపోతే లేదా నిద్రలో శబ్దంతో శ్వాస తీసుకుంటే పిల్లల వైద్యుడితో మాట్లాడండి.",
+      "intro": "పిల్లలు తరచూ నోటితో శ్వాస తీసుకుంటే పిల్లల వైద్యుడితో మాట్లాడండి. దంత వైద్యుడు నోరు పొడిబారడం, పళ్ల అమరికను పరిశీలించగలరు.",
+      "paragraphs": [
+        "పిల్లలు ఎప్పుడు నోటితో శ్వాస తీసుకుంటున్నారు, లేచేసరికి నోరు ఎండిపోతోందా, గురక వినిపిస్తోందా అని గమనించండి."
+      ]
+    },
+    "cover_file": "6a6068cde6a9c_1784703181.png",
+    "cover_alt": "Side views comparing airflow through the nose and mouth",
+    "source": "https://my.clevelandclinic.org/health/diseases/22734-mouth-breathing",
+    "faq": [
+      {
+        "q": "Can a dental examination identify every cause?",
+        "a": "No. A dentist can check oral dryness and bite development. Discuss persistent nasal blockage or noisy sleep with the child’s doctor."
+      }
+    ],
+    "related": {
+      "/Child-Pediatric-Dental-Care-Treatment-In-Vizianagaram": "Children’s Dental Care",
+      "/fullblog?id=bad-breath-causes-treatment-prevention-vizianagaram": "Persistent Bad Breath After Brushing"
+    }
+  },
+  "/fullblog?id=mouth-ulcer-that-wont-heal-warning-signs-causes-treatment-vizianagaram": {
+    "id": "B56",
+    "title": "A Mouth Ulcer That Does Not Heal | Apple Dental",
+    "desc": "A mouth ulcer that lasts more than three weeks needs assessment by a dentist or doctor. Seek advice sooner for a worsening or unusual sore.",
+    "h1": "A Mouth Ulcer That Does Not Heal",
+    "kind": "article",
+    "intro": "A mouth ulcer that lasts more than three weeks needs assessment by a dentist or doctor. Seek advice sooner for a worsening or unusual sore.",
+    "record_key": "mouth-ulcer-that-wont-heal-warning-signs-causes-treatment-vizianagaram",
+    "datePublished": "2026-06-16",
+    "category": "Mouth Ulcer",
+    "paragraphs": [
+      "Mouth ulcers, also known as oral ulcers, are small sores that develop inside the mouth. They commonly appear on the inner cheeks, lips, tongue, gums, or roof of the mouth. These ulcers are often round or oval in shape, with a white, yellow, or gray center surrounded by a red border."
+    ],
+    "te": {
+      "h": "నోటిలో పుండు మానకపోతే",
+      "q": "వైద్యుడికి ఏం చెప్పాలి?",
+      "a": "పుండు ఎప్పుడు వచ్చింది, మారిందా, రక్తం వస్తోందా అని చెప్పండి. దగ్గరలో పదునైన పన్ను లేదా దంత పరికరం ఉంటే తెలపండి.",
+      "intro": "నోటి పుండు మూడు వారాలకు మించి తగ్గకపోతే దంత వైద్యుడిని లేదా డాక్టర్‌ను సంప్రదించండి. సమస్య పెరుగుతుంటే ముందే చూపించండి.",
+      "paragraphs": [
+        "నోటి పూత లేదా ఓరల్ అల్సర్స్ అనేవి నోటి లోపల ఏర్పడే చిన్న చిన్న పుండ్లు. ఇవి సాధారణంగా బుగ్గల లోపలి భాగం, పెదవులు, నాలుక, చిగుళ్లు లేదా నోటి పైకప్పు మీద వస్తుంటాయి. ఇవి గుండ్రంగా లేదా కోడిగుడ్డు ఆకారంలో ఉండి... చుట్టూ ఎర్రటి బోర్డర్‌తో, మధ్యలో తెలుపు, పసుపు లేదా బూడిద రంగులో ఉంటాయి."
+      ]
+    },
+    "cover_file": "6a31166bdb73f_1781601899.png",
+    "cover_alt": "Small sore on the inside of the lower lip",
+    "source": "https://www.nhs.uk/conditions/mouth-ulcers/",
+    "faq": [
+      {
+        "q": "What should I tell the clinician?",
+        "a": "Explain when the ulcer began, whether it has changed and if it bleeds. Mention a nearby sharp tooth or dental appliance."
+      }
+    ],
+    "related": {
+      "/Head-Neck-Treatment-In-Vizianagaram": "Head and Neck Assessment",
+      "/fullblog?id=Black-Gum-Treatment": "Dark Gums: Natural Colour or a New Change?"
+    }
+  },
+  "/fullblog?id=shifting-teeth-causes-warning-signs": {
+    "id": "B57",
+    "title": "New Gaps and Shifting Teeth in Adults | Apple Dental",
+    "desc": "A changing gap or newly crowded teeth can have several causes. A gum and bite assessment helps decide whether orthodontic care is appropriate.",
+    "h1": "New Gaps and Shifting Teeth in Adults",
+    "kind": "article",
+    "intro": "A changing gap or newly crowded teeth can have several causes. A gum and bite assessment helps decide whether orthodontic care is appropriate.",
+    "record_key": "shifting-teeth-causes-warning-signs",
+    "datePublished": "2026-09-15",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "Mention previous braces, changes in retainer fit, injury and missing teeth. Earlier photographs or dental records may help establish when the spacing changed."
+    ],
+    "te": {
+      "h": "పెద్దవారిలో పళ్లు కదలడం, కొత్తగా ఖాళీలు రావడం",
+      "q": "వెంటనే అలైనర్లు వాడవచ్చా?",
+      "a": "పళ్లు ఎందుకు కదిలాయో వైద్యుడు ముందుగా పరిశీలిస్తారు. పళ్ల అమరిక మార్చే ముందు చిగుళ్ల వ్యాధికి చికిత్స అవసరం కావచ్చు.",
+      "intro": "పళ్ల మధ్య కొత్తగా ఖాళీ ఏర్పడితే ముందుగా కారణం తెలుసుకోండి. అలైనర్లకు ముందు చిగుళ్ల ఆరోగ్యం పరిశీలించాలి.",
+      "paragraphs": [
+        "గతంలో బ్రేసెస్ వాడినా, రిటైనర్ సరిపోకపోయినా, గాయమైనా, పన్ను పోయినా చెప్పండి. పాత ఫోటోలు లేదా రికార్డులతో ఖాళీ ఎప్పుడు మారిందో తెలుసుకోవచ్చు."
+      ]
+    },
+    "cover_file": "6aa8cd274e931_1789447463.png",
+    "cover_alt": "Person examining tooth alignment in a hand mirror",
+    "source": "https://www.nhs.uk/tests-and-treatments/braces/",
+    "faq": [
+      {
+        "q": "Can I start aligners straight away?",
+        "a": "The dentist first checks why the teeth moved. Active gum problems may need treatment before planned tooth movement."
+      }
+    ],
+    "related": {
+      "/Clear-Aligners-In-Vizianagaram": "Clear Aligners",
+      "/fullblog?id=why-teeth-shift-gum-disease-and-bone-loss": "Gum Support, Bone Loss and Tooth Movement"
+    }
+  },
+  "/fullblog?id=small-tooth-problems-warning-signs": {
+    "id": "B58",
+    "title": "Small Tooth Changes Worth Checking | Apple Dental",
+    "desc": "A new rough edge, repeated sensitivity or food catching in one spot can be worth checking even if the discomfort is mild.",
+    "h1": "Small Tooth Changes Worth Checking",
+    "kind": "article",
+    "intro": "A new rough edge, repeated sensitivity or food catching in one spot can be worth checking even if the discomfort is mild.",
+    "record_key": "small-tooth-problems-warning-signs",
+    "datePublished": "2026-10-05",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "A sharp sensation when consuming hot, cold, sweet, or acidic foods can have different causes. Enamel wear, exposed tooth roots, cavities, and other dental conditions may contribute to sensitivity. Persistent or worsening sensitivity should be evaluated by a dentist.",
+      "Regular bleeding during brushing or flossing can be associated with gum inflammation caused by plaque buildup. While improving oral hygiene may help in some situations, persistent bleeding should be professionally assessed.",
+      "Bad breath that continues despite regular brushing may have an underlying oral cause. Plaque buildup, gum problems, tongue coating, dry mouth, and certain dental conditions can contribute to persistent mouth odor.",
+      "Discomfort when biting or chewing can have several causes, including tooth decay, a cracked tooth, inflammation, or problems affecting surrounding tissues. If chewing repeatedly causes discomfort, it is worth having the tooth examined."
+    ],
+    "te": {
+      "h": "పళ్లలో ఏ చిన్న మార్పులకు పరీక్ష అవసరం?",
+      "q": "పరీక్షకు వెళ్లినప్పుడు ఏ వివరాలు ఉపయోగపడతాయి?",
+      "a": "ఏ పన్ను, దేనివల్ల ఇబ్బంది వస్తుంది, ఎంతసేపు ఉంటుంది అని గమనించండి. వాపు లేదా తీవ్రమైన లక్షణాలకు అత్యవసర సహాయం పొందండి.",
+      "intro": "పంటికి కొత్తగా చురుకు, గరుకు అంచు లేదా ఆహారం ఇరుక్కోవడం గమనిస్తే పరీక్ష చేయించుకోండి.",
+      "paragraphs": [
+        "చల్లటి, వేడి, తీపి లేదా పుల్లని ఆహారం తీసుకున్నప్పుడు పళ్లలో ఒక్కసారిగా జలదరించడం లేదా నొప్పి రావడం వివిధ కారణాల వల్ల ఉండవచ్చు. ఎనామెల్ అరిగిపోవడం, పంటి వేరు బయటపడటం, క్యావిటీలు వంటి సమస్యలు దీనికి కారణం కావచ్చు. సెన్సిటివిటీ పదేపదే వస్తుంటే డెంటిస్ట్‌ను సంప్రదించడం మంచిది.",
+        "బ్రష్ చేసేటప్పుడు లేదా పళ్ల మధ్య శుభ్రం చేసేటప్పుడు తరచుగా చిగుళ్ల నుంచి రక్తం రావడం సాధారణంగా పరిగణించకూడదు. పళ్లపై పేరుకునే ప్లాక్ వల్ల చిగుళ్లలో వాపు ఏర్పడవచ్చు. రక్తస్రావం కొనసాగితే దంత వైద్యుడి ద్వారా పరీక్ష చేయించుకోవడం అవసరం.",
+        "రోజూ బ్రష్ చేసినప్పటికీ నోటి దుర్వాసన కొనసాగుతుంటే దానికి ఏదైనా అంతర్లీన నోటి సమస్య కారణం కావచ్చు. ప్లాక్, చిగుళ్ల సమస్యలు, నాలుకపై పేరుకునే పొర, నోరు పొడిబారడం వంటి కారణాలు నోటి దుర్వాసనకు దారితీయవచ్చు.",
+        "ఆహారం కొరికేటప్పుడు లేదా నమిలేటప్పుడు నొప్పి లేదా అసౌకర్యం కలగడానికి పంటి క్షయం, పంటిలో పగులు, వాపు లేదా పంటి చుట్టూ ఉన్న కణజాల సమస్యలు వంటి కారణాలు ఉండవచ్చు. ఒకే పంటిలో పదేపదే నొప్పి వస్తుంటే దాన్ని నిర్లక్ష్యం చేయకుండా పరీక్ష చేయించుకోవడం మంచిది."
+      ]
+    },
+    "cover_file": "6ac3418fa968b_1791181199.png",
+    "cover_alt": "Illustration of changes in a tooth from early damage to deeper decay",
+    "source": "https://www.nhs.uk/symptoms/toothache/",
+    "faq": [
+      {
+        "q": "What information helps at a check-up?",
+        "a": "Note which tooth is affected, what triggers discomfort and how long it lasts. Seek urgent help for swelling or severe symptoms."
+      }
+    ],
+    "related": {
+      "/service": "Dental Treatments in Vizianagaram",
+      "/fullblog?id=why-does-my-tooth-hurt-when-i-chew": "Why Does My Tooth Hurt When I Chew?"
+    }
+  },
+  "/fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference": {
+    "id": "B59",
+    "title": "Teeth Cleaning vs Whitening | Apple Dental",
+    "desc": "Cleaning removes plaque, tartar and some surface stains. Whitening aims to change natural tooth colour. A dental check helps explain which may suit you.",
+    "h1": "Teeth Cleaning vs Whitening",
+    "kind": "article",
+    "intro": "Cleaning removes plaque, tartar and some surface stains. Whitening aims to change natural tooth colour. A dental check helps explain which may suit you.",
+    "record_key": "teeth-cleaning-vs-teeth-whitening-whats-the-difference",
+    "datePublished": "2026-09-29",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "Neither treatment replaces the other. A person may need regular professional cleaning for oral health and may or may not benefit from whitening depending on their individual goals and dental condition."
+    ],
+    "te": {
+      "h": "క్లీనింగ్, వైటెనింగ్ మధ్య తేడా",
+      "q": "క్లీనింగ్ తర్వాత కూడా పళ్లు పసుపుగా ఎందుకు ఉన్నాయి?",
+      "a": "బయటి మురికి పోయినా సహజ రంగు లేదా పంటి లోపలి మార్పు అలాగే ఉండవచ్చు. ముందుగా కారణం అడగండి.",
+      "intro": "క్లీనింగ్‌తో పళ్లపై మురికి తొలగుతుంది. వైటెనింగ్‌తో సహజ పళ్ల రంగు మారవచ్చు. రెండింటి ప్రయోజనాలు వేరు.",
+      "paragraphs": [
+        "క్లీనింగ్, వైటెనింగ్ వేర్వేరు అవసరాలకు ఉపయోగపడతాయి. పళ్ల రంగు మారడానికి కారణాన్ని బట్టి వైటెనింగ్ ఉపయోగపడుతుందో లేదో తెలుసుకోవచ్చు."
+      ]
+    },
+    "cover_file": "6abb9128c05a2_1790677288.png",
+    "cover_alt": "Scaling deposits from a tooth compared with applying whitening gel",
+    "source": "https://www.nhs.uk/tests-and-treatments/teeth-whitening/",
+    "faq": [
+      {
+        "q": "Why are my teeth still yellow after a cleaning?",
+        "a": "The natural shade or a change within the tooth can remain after external deposits have been removed. Ask about the cause first."
+      }
+    ],
+    "related": {
+      "/Teeth-Whitening-Treatment-In-Vizianagaram": "Teeth Whitening",
+      "/fullblog?id=62": "What Happens During Teeth Cleaning?"
+    }
+  },
+  "/fullblog?id=teeth-gap-closure-smile-makeover-success-story": {
+    "id": "B60",
+    "title": "Closing a Gap Between Front Teeth | Apple Dental",
+    "desc": "A front tooth gap may relate to tooth size, position or gum support. Identifying the cause helps compare alignment with changes to tooth shape.",
+    "h1": "Closing a Gap Between Front Teeth",
+    "kind": "article",
+    "intro": "A front tooth gap may relate to tooth size, position or gum support. Identifying the cause helps compare alignment with changes to tooth shape.",
+    "record_key": "teeth-gap-closure-smile-makeover-success-story",
+    "datePublished": "2026-06-29",
+    "category": "Smile make over",
+    "paragraphs": [
+      "Bonding and veneers change tooth shape. Orthodontic treatment moves teeth. Ask which approach fits the width of the gap and the way your teeth meet."
+    ],
+    "te": {
+      "h": "ముందు పళ్ల మధ్య ఖాళీని తగ్గించడం",
+      "q": "బాండింగ్‌తో ప్రతి ఖాళీని మూయవచ్చా?",
+      "a": "లేదు. ఖాళీ వెడల్పు, కాటు, పళ్ల పరిమాణం ముఖ్యం. కొత్తగా వచ్చిన ఖాళీని సరిచేసే ముందు పరీక్ష చేయించుకోండి.",
+      "intro": "ముందు పళ్ల మధ్య ఖాళీకి కారణం తెలుసుకున్న తర్వాత పళ్ల అమరిక మార్చాలా లేదా ఆకారం సవరించాలా నిర్ణయిస్తారు.",
+      "paragraphs": [
+        "బాండింగ్, వెనియర్లతో పంటి ఆకారం మార్చవచ్చు. ఆర్థోడాంటిక్ చికిత్సతో పళ్ల స్థానం మార్చవచ్చు. ఖాళీ వెడల్పు, కాటుకు ఏ పద్ధతి సరిపోతుందో అడగండి."
+      ]
+    },
+    "cover_file": "6a42096cba0d7_1782712684.png",
+    "cover_alt": "Paired views of a smile with a gap between the front teeth and after gap closure",
+    "source": "https://www.mouthhealthy.org/all-topics-a-z/veneers",
+    "faq": [
+      {
+        "q": "Can bonding close every gap?",
+        "a": "No. The width of the space, bite and tooth proportions matter. A new gap needs assessment before a cosmetic repair."
+      }
+    ],
+    "related": {
+      "/Smile-Makeover-Treatment-In-Vizianagaram": "Smile Makeover",
+      "/fullblog?id=shifting-teeth-causes-warning-signs": "New Gaps and Shifting Teeth in Adults"
+    }
+  },
+  "/fullblog?id=why-does-my-tooth-hurt-when-i-chew": {
+    "id": "B61",
+    "title": "Why Does My Tooth Hurt When I Chew? | Apple Dental",
+    "desc": "Pain while chewing can come from a crack, decay, an inflamed tooth or the tissues around it. A bite test may help locate the cause.",
+    "h1": "Why Does My Tooth Hurt When I Chew?",
+    "kind": "article",
+    "intro": "Pain while chewing can come from a crack, decay, an inflamed tooth or the tissues around it. A bite test may help locate the cause.",
+    "record_key": "why-does-my-tooth-hurt-when-i-chew",
+    "datePublished": "2026-06-01",
+    "category": "Dental Advice",
+    "paragraphs": [
+      "When you visit a dental clinic for chewing-related tooth pain, your dentist will perform a thorough evaluation. This may include checking your bite alignment, examining the affected tooth, evaluating the gums, and taking digital X-rays if necessary."
+    ],
+    "te": {
+      "h": "నమిలేటప్పుడు పంటి నొప్పి ఎందుకు వస్తుంది?",
+      "q": "పంటి పుచ్చు ఒక్కటే కారణమా?",
+      "a": "కాదు. కొరికేటప్పుడు, ఒత్తిడి తగ్గేటప్పుడు లేదా తిన్న తర్వాత నొప్పి వస్తుందో చెప్పండి. కారణాన్ని గుర్తించడానికి ఇది ఉపయోగపడుతుంది.",
+      "intro": "నమిలేటప్పుడు నొప్పికి పంటి పుచ్చు ఒక్కటే కారణం కాదు. కొరికినప్పుడా, ఒత్తిడి తగ్గినప్పుడా నొప్పి వస్తుందో చెప్పండి.",
+      "paragraphs": [
+        "దంత వైద్యుడు పళ్లు కలిసే తీరు, నొప్పిగా ఉన్న పన్ను, చిగుళ్లను పరిశీలిస్తారు. అవసరమైతే ఎక్స్‌రే తీస్తారు."
+      ]
+    },
+    "cover_file": "6a1d6b0b54b47_1780312843.png",
+    "cover_alt": "Person holding the jaw beside a diagram of a painful tooth",
+    "source": "https://www.aae.org/patients/dental-symptoms/cracked-teeth/",
+    "faq": [
+      {
+        "q": "Is a cavity the only explanation?",
+        "a": "No. Tell the dentist whether it hurts while biting down, when releasing pressure or after eating. This can help narrow the possibilities."
+      }
+    ],
+    "related": {
+      "/Rootcanal-Treatment-In-Vizianagaram": "Root Canal Treatment",
+      "/fullblog?id=cracked-tooth-causes-warning-signs-treatment": "Cracked Tooth Symptoms and Treatment Options"
+    }
+  },
+  "/fullblog?id=why-teeth-shift-gum-disease-and-bone-loss": {
+    "id": "B62",
+    "title": "Gum Support, Bone Loss and Tooth Movement | Apple Dental",
+    "desc": "Changes in the bone supporting a tooth can affect stability. Gum measurements and X-rays help a dentist assess the extent of any loss.",
+    "h1": "Gum Support, Bone Loss and Tooth Movement",
+    "kind": "article",
+    "intro": "Changes in the bone supporting a tooth can affect stability. Gum measurements and X-rays help a dentist assess the extent of any loss.",
+    "record_key": "why-teeth-shift-gum-disease-and-bone-loss",
+    "datePublished": "2026-05-25",
+    "category": "Teeth Gap Treatment",
+    "paragraphs": [
+      "Changes in support can affect how the teeth meet. Mention new spaces, a change in bite or difficulty chewing, even when the gums do not hurt."
+    ],
+    "te": {
+      "h": "చిగుళ్ల ఆధారం, ఎముక తగ్గడం, పళ్ల కదలిక",
+      "q": "పళ్లు కదిలితే ఎముక తగ్గిందని అర్థమా?",
+      "a": "కాదు. పళ్ల కదలికకు అనేక కారణాలు ఉంటాయి. పాత రికార్డులు పోల్చి, చిగుళ్లు, కాటును వైద్యుడు పరీక్షిస్తారు.",
+      "intro": "పళ్లు కదిలిన ప్రతిసారీ ఎముక తగ్గిందని కాదు. చిగుళ్ల పరీక్ష, అవసరమైతే ఎక్స్‌రేతో కారణం తెలుసుకోవచ్చు.",
+      "paragraphs": [
+        "పళ్లకు ఆధారం మారితే కాటు మారవచ్చు. చిగుళ్ల నొప్పి లేకపోయినా కొత్త ఖాళీలు, కాటులో మార్పు లేదా నమలడంలో ఇబ్బంది ఉంటే చెప్పండి."
+      ]
+    },
+    "cover_file": "6a141c79cc6b9_1779702905.png",
+    "cover_alt": "Teeth with uneven spacing beside a diagram of their supporting tissues",
+    "source": "https://www.nhs.uk/conditions/gum-disease/",
+    "faq": [
+      {
+        "q": "Do moving teeth always mean bone loss?",
+        "a": "No. Tooth movement has several possible causes. A dentist can compare earlier records and examine the gums and bite."
+      }
+    ],
+    "related": {
+      "/Gum-Care-Treatment-In-Vizianagaram": "Gum Care and Treatment",
+      "/fullblog?id=shifting-teeth-causes-warning-signs": "New Gaps and Shifting Teeth in Adults"
+    }
+  }
+}

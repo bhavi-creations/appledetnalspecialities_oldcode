@@ -6,15 +6,14 @@ if (isset($_POST['submit'])) {
     $type   = $_POST['holiday_type'];
     $reason = $_POST['reason'];
 
-    $conn->query("INSERT INTO holidays (holiday_date, holiday_type, reason) 
-                   VALUES ('$date','$type','$reason')");
+    $stmt = $conn->prepare('INSERT INTO holidays (holiday_date, holiday_type, reason) VALUES (?, ?, ?)');
+    $stmt->bind_param('sss', $date, $type, $reason);
+    $stmt->execute();
 
     echo "<script>alert('Holiday Added');</script>";
 }
 ?>
 <?php include 'header.php'; ?>
-
-
 
 <div class="container my-5">
     <div class="row justify-content-center">
@@ -32,8 +31,8 @@ if (isset($_POST['submit'])) {
                         <label class="form-label">Type</label>
                         <select name="holiday_type" class="form-select" required>
                             <option value="">Select The Leave</option>
-                            <option value="morning">Morning (8AM – 1PM)</option>
-                            <option value="afternoon">Afternoon (2PM – 9PM)</option>
+                            <option value="morning">Morning (9 am – 2 pm)</option>
+                            <option value="afternoon">Afternoon (2 pm – 8 pm)</option>
                             <option value="fullday">Full Day</option>
                         </select>
                     </div>
@@ -51,6 +50,5 @@ if (isset($_POST['submit'])) {
         </div>
     </div>
 </div>
-
 
 <?php include 'footer.php'; ?>

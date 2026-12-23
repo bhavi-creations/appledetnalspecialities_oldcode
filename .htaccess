@@ -1,119 +1,61 @@
-# Enable Rewrite Engine
-RewriteEngine On
-RewriteBase /
-
-# ---------- SEO redirects (301) ----------
-# Homepage duplicates -> /
-RewriteCond %{THE_REQUEST} \s/(Home|home|index)(\.php)?[\s?]
-RewriteRule ^ / [R=301,L]
-
-# Old homepage blog links -> blog posts
-RewriteCond %{THE_REQUEST} \s/fullblog_newpage(\.php)?\?id=118[\s&]
-RewriteRule ^ /fullblog?id=dental-crowns-vs-veneers [R=301,L]
-RewriteCond %{THE_REQUEST} \s/fullblog_newpage(\.php)?\?id=117[\s&]
-RewriteRule ^ /fullblog?id=small-tooth-problems-warning-signs [R=301,L]
-RewriteCond %{THE_REQUEST} \s/fullblog_newpage(\.php)?\?id=116[\s&]
-RewriteRule ^ /fullblog?id=teeth-cleaning-vs-teeth-whitening-whats-the-difference [R=301,L]
-
-# Old underscore URLs -> treatment pages
-RewriteRule ^dental_implants_treatment_in_vizianagaram(\.php)?$ /Dental-Implants-Treatment-In-Vizianagaram [R=301,L]
-RewriteRule ^gum_care_treatment_in_vizianagaram(\.php)?$ /Gum-Care-Treatment-In-Vizianagaram [R=301,L]
-RewriteRule ^gum_surgery_treatment_in_vizianagaram(\.php)?$ /Gum-Surgery-Treatment-In-Vizianagaram [R=301,L]
-RewriteRule ^rootcanal_treatment_in_vizianagaram(\.php)?$ /Rootcanal-Treatment-In-Vizianagaram [R=301,L]
-RewriteRule ^periapical_surgery_treatment_in_vizianagaram(\.php)?$ /Periapical-Surgery-Treatment-In-Vizianagaram [R=301,L]
-
-# Capitalised URLs -> real pages
-RewriteCond %{THE_REQUEST} \s/Appointment(\.php)?[\s?]
-RewriteRule ^ /appointment [R=301,L]
-RewriteCond %{THE_REQUEST} \s/Service[\s?]
-RewriteRule ^ /service [R=301,L]
-RewriteCond %{THE_REQUEST} \s/Doctor[\s?]
-RewriteRule ^ /doctor [R=301,L]
-RewriteCond %{THE_REQUEST} \s/Gallery[\s?]
-RewriteRule ^ /gallery [R=301,L]
-RewriteCond %{THE_REQUEST} \s/Blogs[\s?]
-RewriteRule ^ /blogs [R=301,L]
-# ---------- end SEO redirects ----------
-
-# ============================================
-# ENVIRONMENT-BASED CONFIGURATION
-# ============================================
-# Set environment variable based on server
-# Method 1: Detect by server IP or hostname
-# Method 2: Manually set in Apache/PHP config
-# Method 3: Check specific directory existence
-
-# Auto-detect AWS by checking common AWS identifiers
-# Skip PHP hiding rules if on AWS
-SetEnvIf Host "amazonaws.com" IS_AWS=1
-SetEnvIf Host "your-aws-domain.com" IS_AWS=1
-SetEnvIf Host "aws.yourdomain.com" IS_AWS=1
-
-# Or detect by server IP pattern (replace with your AWS IP range)
-# SetEnvIf Remote_Addr "^3\..*" IS_AWS=1
-# SetEnvIf Remote_Addr "^18\..*" IS_AWS=1
-
-# ============================================
-# PHP EXTENSION HIDING (NOT on AWS)
-# ============================================
-
-# Remove .php extension from URL (301 redirect)
-RewriteCond %{ENV:IS_AWS} !^1$
-RewriteCond %{THE_REQUEST} ^GET\ /[^?\s]+\.php [NC]
-RewriteRule ^(.*)\.php$ /$1 [R=301,L,NE]
-
-# Internal rewrite: Add .php extension if file exists
-RewriteCond %{ENV:IS_AWS} !^1$
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME}.php -f
-RewriteRule ^(.+)/?$ $1.php [L,QSA]
-
-# ============================================
-# AWS-SPECIFIC RULES (Optional)
-# ============================================
-# These rules ONLY apply on AWS
-# Example: Different caching, redirects, etc.
-
-# RewriteCond %{ENV:IS_AWS} ^1$
-# RewriteRule ... [rules specific to AWS]
-
-# ============================================
-# COMMON SECURITY & OPTIMIZATION
-# ============================================
-
-# Prevent access to hidden files
+Options -Indexes -MultiViews
+AddDefaultCharset UTF-8
+DirectoryIndex Home.php index.php index.html
 <FilesMatch "^\.">
     Require all denied
 </FilesMatch>
-
-# Prevent directory listing
-Options -Indexes
-
-# Character encoding
-AddDefaultCharset UTF-8
-
-# Compression
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript
 </IfModule>
 
-# Error documents (optional)
-# ErrorDocument 404 /404.php
-# ErrorDocument 500 /500.php
-
-
-
 RewriteEngine On
+RewriteCond %{REQUEST_URI} ^(/(?:[A-Za-z0-9_.-]+/)*)[^/]*$
+RewriteRule ^[^/]+$ - [E=SITE_BASE:%1]
+# The TLS terminator owns host normalization. Use relative paths for XAMPP subfolders.
+# Never redirect a POST or a handler such as get_slots.php.
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{THE_REQUEST} \s/+(?:[^?\s]*/)?(?:Home|home|index)(?:\.php)?[?\s]
+RewriteRule ^(?:Home|home|index)(?:\.php)?$ %{ENV:SITE_BASE} [R=301,L]
 
-RewriteRule ^([a-zA-Z0-9-]+)$ newsletter.php?slug=$1 [L,QSA]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{QUERY_STRING} ^(.*&)?id=118(&.*)?$
+RewriteRule ^fullblog_newpage(?:\.php)?$ %{ENV:SITE_BASE}fullblog?%1id=dental-crowns-vs-veneers%2 [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{QUERY_STRING} ^(.*&)?id=117(&.*)?$
+RewriteRule ^fullblog_newpage(?:\.php)?$ %{ENV:SITE_BASE}fullblog?%1id=small-tooth-problems-warning-signs%2 [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{QUERY_STRING} ^(.*&)?id=116(&.*)?$
+RewriteRule ^fullblog_newpage(?:\.php)?$ %{ENV:SITE_BASE}fullblog?%1id=teeth-cleaning-vs-teeth-whitening-whats-the-difference%2 [R=301,L]
 
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^Appointment(?:\.php)?$ %{ENV:SITE_BASE}appointment [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^Doctor(?:\.php)?$ %{ENV:SITE_BASE}doctor [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^Service(?:\.php)?$ %{ENV:SITE_BASE}service [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^Gallery(?:\.php)?$ %{ENV:SITE_BASE}gallery [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^Blogs(?:\.php)?$ %{ENV:SITE_BASE}blogs [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^dental_implants_treatment_in_vizianagaram(?:\.php)?$ %{ENV:SITE_BASE}Dental-Implants-Treatment-In-Vizianagaram [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^gum_care_treatment_in_vizianagaram(?:\.php)?$ %{ENV:SITE_BASE}Gum-Care-Treatment-In-Vizianagaram [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^gum_surgery_treatment_in_vizianagaram(?:\.php)?$ %{ENV:SITE_BASE}Gum-Surgery-Treatment-In-Vizianagaram [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^rootcanal_treatment_in_vizianagaram(?:\.php)?$ %{ENV:SITE_BASE}Rootcanal-Treatment-In-Vizianagaram [R=301,L]
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteRule ^periapical_surgery_treatment_in_vizianagaram(?:\.php)?$ %{ENV:SITE_BASE}Periapical-Surgery-Treatment-In-Vizianagaram [R=301,L]
 
-
-RewriteEngine On
-
-# URL చివర .php లేకుండా ఉండటానికి
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{THE_REQUEST} \s/+[^?\s]*\.php[?\s]
+RewriteRule ^(About|Contact|appointment|doctor|service|gallery|blogs|fullblog|terms|privacy|[A-Za-z-]+-In-Vizianagaram)\.php$ %{ENV:SITE_BASE}$1 [R=301,L]
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-f
-RewriteRule ^([a-zA-Z0-9_-]+)$ fullblog.php?id=$1 [L,QSA]
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^([A-Za-z0-9_-]+)$ $1.php [END]
 
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^[A-Za-z0-9_-]+$ not-found.php [END]

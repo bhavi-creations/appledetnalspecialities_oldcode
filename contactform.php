@@ -1,26 +1,15 @@
 <?php
 use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
+require_once __DIR__.'/includes/forms.php';
+require_once __DIR__.'/vendor/autoload.php';
 
-require 'vendor/autoload.php'; // Adjust the path to autoload.php based on your project
-
-// Check if the form is submitted
-//-----Contact form------
-
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    // Assign POST data to variables
-    $name = $_POST['name'] ?? '';
-    $email = $_POST['email'] ?? '';
-
-    $number = $_POST['number'] ?? '';
-
-    $message = $_POST['message'] ?? '';
-
-    // Create a new PHPMailer instance
+// Shared by contact and appointment requests. The isolated test server overrides SMTP with a loopback inbox.
+function sendClinicMail(string $subject, string $text, ?string $recipient = null): bool
+{
     $mail = new PHPMailer(true);
-
     try {
-        // Server settings for Gmail SMTP
+        $mail->CharSet = 'UTF-8';
+        $mail->Timeout = 10;
         $mail->isSMTP();
         $mail->Host = 'smtp.gmail.com';
         $mail->SMTPAuth = true;
@@ -28,31 +17,33 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $mail->Password = 'cbnriaxzdvvhtwet'; // Your Gmail password
         $mail->SMTPSecure = 'tls';
         $mail->Port = 587;
-
-        // Recipients
-        $mail->setFrom('appledentalclinic2025@gmail.com', 'Apple Dental Specialities'); // Your Gmail email and name
-        $mail->addAddress('appledentalclinic2025@gmail.com', 'Apple Dental Specialities'); // Recipient's email and name
-
-        // Content
-        $mail->isHTML(true);
-        $mail->Subject = 'New Message from Contact Form';
-        $mail->Body = "
-           
-            <h1>Contact Details</h1>
-            <p><strong>Name:</strong> $name</p>
-            <p><strong>Email:</strong> $email</p>
-        
-            <p><strong>Phone:</strong> $number</p>
-            <p><strong>Message:</strong>$message</p>
-        ";
-
-        $mail->send();
-        echo '<script> window.alert("Message has been sent.\n\nPlease click OK."); window.location.href="Home.php";</script>';
-    } catch (Exception $e) {
-        echo "Message could not be sent. Mailer Error: {$mail->ErrorInfo}";
+        if (getenv('CLINIC_TEST_SMTP_PORT')) {
+            $port = (int)getenv('CLINIC_TEST_SMTP_PORT');
+            if (!$port) return false;
+            $mail->Host = '127.0.0.1';
+            $mail->Port = $port;
+            $mail->SMTPAuth = $mail->SMTPAutoTLS = false;
+            $mail->SMTPSecure = '';
+            $mail->Username = $mail->Password = '';
+        }
+        $mail->setFrom('appledentalclinic2025@gmail.com', CLINIC_NAME);
+        $mail->addAddress($recipient ?? 'appledentalclinic2025@gmail.com');
+        $mail->isHTML(false);
+        $mail->Subject = $subject;
+        $mail->Body = $text;
+        return $mail->send();
+    } catch (Throwable $error) {
+        error_log('Clinic notification delivery failed.');
+        return false;
     }
-} else {
-    // If accessed directly without POST data
-    echo 'Access Denied';
 }
-?>
+
+if (realpath($_SERVER['SCRIPT_FILENAME']) === __FILE__) {
+    $input = formInput('contact');
+    $text = "Name: {$input['name']}\nPhone: {$input['number']}\nEmail: {$input['email']}\nMessage: {$input['message']}";
+    if (!sendClinicMail('New contact enquiry', $text)) {
+        formResponse(503, 'Unable to send your message. Please try again or call reception.');
+    }
+    finishForm('contact');
+    formResponse(200, 'Your message has been sent.');
+}

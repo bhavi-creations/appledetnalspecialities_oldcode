@@ -1,72 +1,38 @@
-<?php include 'header.php'; ?>
-
-    <!-- Hero Section -->
-    <section class="dsdl-hero text-center" style="position: relative; height: 40vh; background-image: url('images1/about-bg.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center;">
-        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4);"></div>
-        <h1 style="position: relative; z-index: 2; color: white; font-size: 2.5rem; font-weight: bold; text-transform: uppercase;">Before & After Gallery</h1>
-    </section>
-
-
-
-    <section class="NR-gallery-section" data-aos="fade-up">
-        <div class="col-md-12 text-center d-flex flex-column align-items-center justify-content-center">
-            <h4 class="text-primary section-subtitle">TRANSFORMING SMILES EVERY DAY</h4>
-            <h2 class="font-weight-bold section-title">Before & After <strong>Dental Transformations</strong></h2>
-            <p class="text-muted section-description">
-                See the stunning results we’ve achieved for patients across Vizianagaram. Your dream smile is just a visit away!
-            </p>
-        </div>
-        <div class="container">
-            <div class="row g-4">
-                <!-- Gallery Item 1 -->
-                <div class="col-md-4">
+<?php
+require __DIR__.'/header.php';
+$gallery = [
+    1 => 'Teeth whitening with before and after views',
+    2 => 'Composite restoration with before and after views',
+    3 => 'Front tooth gap closure with before and after views',
+    4 => 'Crowns, bridges and veneers with before and after views',
+    5 => 'Zirconia crown with before and after views',
+];
+if (!localPreview()) {
+    $approved = explode(',', (string)getenv('APPROVED_GALLERY_IMAGES'));
+    $gallery = array_intersect_key($gallery, array_flip($approved));
+}
+?>
+<main>
+    <?php hero($page); ?>
+    <section class="NR-gallery-section container">
+        <?php if ($gallery): ?>
+            <?php introduction($page); ?>
+        <?php else: ?>
+            <p class="page-intro">Please contact reception to ask about treatment examples.</p>
+        <?php endif ?>
+        <div class="row g-4 justify-content-center">
+            <?php foreach ($gallery as $index => $caption):
+                $src = "images1/before-after$index.jpg"; ?>
+                <figure class="col-md-6 col-lg-4 mb-0">
                     <div class="NR-gallery-item">
-                        <img src="images1/before-after1.jpg" alt="Before After 1" class="img-fluid">
-                        <div class="NR-overlay">
-                            <div class="NR-overlay-text">Teeth Whitening</div>
-                        </div>
+                        <img src="<?= esc($src) ?>" alt="<?= esc($caption) ?>" <?= mediaDimensions($src) ?> class="img-fluid" loading="lazy">
+                        <div class="NR-overlay" aria-hidden="true"><div class="NR-overlay-text"><?= esc($caption) ?></div></div>
                     </div>
-                </div>
-                <!-- Gallery Item 2 -->
-                <div class="col-md-4">
-                    <div class="NR-gallery-item">
-                        <img src="images1/before-after2.jpg" alt="Before After 2" class="img-fluid">
-                        <div class="NR-overlay">
-                            <div class="NR-overlay-text">Composite Restoration</div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 3 -->
-                <div class="col-md-4">
-                    <div class="NR-gallery-item">
-                        <img src="images1/before-after3.jpg" alt="Before After 3" class="img-fluid">
-                        <div class="NR-overlay">
-                            <div class="NR-overlay-text">Space Closure</div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 4 -->
-                <div class="col-md-4">
-                    <div class="NR-gallery-item">
-                        <img src="images1/before-after4.jpg" alt="Before After 4" class="img-fluid">
-                        <div class="NR-overlay">
-                            <div class="NR-overlay-text">Crown, Bridges & veneers</div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 5 -->
-                <div class="col-md-4">
-                    <div class="NR-gallery-item">
-                        <img src="images1/before-after5.jpg" alt="Before After 5" class="img-fluid">
-                        <div class="NR-overlay">
-                            <div class="NR-overlay-text">Zirconia Crown</div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Gallery Item 6 -->
-            </div>
+                    <figcaption class="mt-2 text-center" aria-hidden="true"><?= esc($caption) ?></figcaption>
+                </figure>
+            <?php endforeach ?>
         </div>
     </section>
-
-
-<?php include 'footer.php'; ?>
+    <?php questions($page); relatedReading($page); ?>
+</main>
+<?php require __DIR__.'/footer.php'; ?>

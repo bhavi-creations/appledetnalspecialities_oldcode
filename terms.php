@@ -1,8 +1,13 @@
 <?php include "header.php"; ?>
 
-<div class="container py-5">
+<div class="container policy-page py-5">
 
     <h1>Terms and Conditions</h1>
+    <?php if (getenv('POLICY_NAV_APPROVED') === '1' || localPreview()): ?>
+        <aside aria-label="Website navigation">
+            <?php introduction($page); questions($page); relatedReading($page); ?>
+        </aside>
+    <?php endif ?>
     <p>Last updated: July 09, 2025</p>
     <p>Please read these terms and conditions carefully before using Our Service.</p>
     <h2>Interpretation and Definitions</h2>
